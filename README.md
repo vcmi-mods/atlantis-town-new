@@ -10,7 +10,7 @@ Atlantis was an empire of mage-engineers that sank beneath the sea, yet endured 
 - Own town screen, siege, puzzle map, creature animations and sounds, and town music
 - English and Polish texts
 
-The full list of creatures and buildings is in [description.md](atlantis-town/description.md).
+The full list of creatures and buildings is in [description.md](atlantyda-town/description.md).
 
 ![Creatures](screenshots/02-creatures.png)
 
@@ -33,7 +33,9 @@ HotA is not required.
 2. In the VCMI launcher open Mods, choose to install from a file and select the ZIP.
 3. Enable **Atlantis** and start the game.
 
-To install it by hand, copy the folder `atlantis-town` to the `Mods` folder of VCMI, so that `Mods/atlantis-town/mod.json` exists.
+To install it by hand, copy the folder `atlantyda-town` to the `Mods` folder of VCMI, so that `Mods/atlantyda-town/mod.json` exists.
+
+If you have version 1.0.0, delete the folder `Mods/atlantis-town` first. The mod ID changed in 1.0.1, so saved games made with 1.0.0 do not work with newer versions.
 
 ## Known limitations
 

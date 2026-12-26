@@ -1,0 +1,34 @@
+{
+	"basepath": "atlantis/town/buildings/frames/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"dwellingLvl6.png",
+				"dwellingLvl6-01.png",
+				"dwellingLvl6-02.png",
+				"dwellingLvl6-03.png",
+				"dwellingLvl6-04.png",
+				"dwellingLvl6-05.png",
+				"dwellingLvl6-06.png",
+				"dwellingLvl6-07.png",
+				"dwellingLvl6-08.png",
+				"dwellingLvl6-09.png",
+				"dwellingLvl6-10.png",
+				"dwellingLvl6-11.png",
+				"dwellingLvl6-12.png",
+				"dwellingLvl6-13.png",
+				"dwellingLvl6-14.png",
+				"dwellingLvl6-15.png",
+				"dwellingLvl6-16.png",
+				"dwellingLvl6-17.png",
+				"dwellingLvl6-18.png",
+				"dwellingLvl6-19.png",
+				"dwellingLvl6-20.png",
+				"dwellingLvl6-21.png",
+				"dwellingLvl6-22.png",
+				"dwellingLvl6-23.png"
+			]
+		}
+	]
+}

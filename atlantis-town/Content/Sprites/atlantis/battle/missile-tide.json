@@ -1,0 +1,19 @@
+{
+	"basepath": "atlantis/battle/missiles/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"tide-0.png",
+				"tide-1.png",
+				"tide-2.png",
+				"tide-3.png",
+				"tide-4.png",
+				"tide-5.png",
+				"tide-6.png",
+				"tide-7.png",
+				"tide-8.png"
+			]
+		}
+	]
+}

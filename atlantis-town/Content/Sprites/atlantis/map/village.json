@@ -1,0 +1,11 @@
+{
+	"basepath": "atlantis/map/frames/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"village.png"
+			]
+		}
+	]
+}

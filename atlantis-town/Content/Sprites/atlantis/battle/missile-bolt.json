@@ -1,0 +1,19 @@
+{
+	"basepath": "atlantis/battle/missiles/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"bolt-0.png",
+				"bolt-1.png",
+				"bolt-2.png",
+				"bolt-3.png",
+				"bolt-4.png",
+				"bolt-5.png",
+				"bolt-6.png",
+				"bolt-7.png",
+				"bolt-8.png"
+			]
+		}
+	]
+}

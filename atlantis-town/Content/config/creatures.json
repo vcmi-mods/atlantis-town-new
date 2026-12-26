@@ -1,0 +1,994 @@
+{
+	"triton": {
+		"name": {
+			"singular": "Triton",
+			"plural": "Tritons"
+		},
+		"description": "Tritons are the foot soldiers of Atlantis, raised in the coral barracks beneath the crystal dome.",
+		"faction": "atlantis",
+		"level": 1,
+		"cost": {
+			"gold": 60
+		},
+		"attack": 5,
+		"defense": 4,
+		"hitPoints": 10,
+		"speed": 5,
+		"damage": {
+			"min": 1,
+			"max": 3
+		},
+		"fightValue": 100,
+		"aiValue": 80,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 20,
+			"max": 50
+		},
+		"horde": 6,
+		"upgrades": [
+			"tritonLegionary"
+		],
+		"graphics": {
+			"animation": "atlantis/battle/triton.json",
+			"map": "atlantis/map/units/triton.json",
+			"iconSmall": "atlantis/creatures/triton-small.png",
+			"iconLarge": "atlantis/creatures/triton-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.15,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/triton-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/triton-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/triton-attack.wav",
+			"defend": "atlantis/triton-defend.wav",
+			"killed": "atlantis/triton-killed.wav",
+			"move": "atlantis/triton-move.wav",
+			"wince": "atlantis/triton-wince.wav"
+		}
+	},
+	"tritonLegionary": {
+		"name": {
+			"singular": "Triton Legionary",
+			"plural": "Triton Legionaries"
+		},
+		"description": "Legionaries are veteran Tritons, drilled to hold the line against two charges in a single tide.",
+		"faction": "atlantis",
+		"level": 1,
+		"cost": {
+			"gold": 80
+		},
+		"attack": 6,
+		"defense": 6,
+		"hitPoints": 11,
+		"speed": 5,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"fightValue": 123,
+		"aiValue": 123,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 20,
+			"max": 30
+		},
+		"horde": 6,
+		"abilities": {
+			"extraRetaliation": {
+				"type": "ADDITIONAL_RETALIATION",
+				"val": 1
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/tritonLegionary.json",
+			"map": "atlantis/map/units/tritonLegionary.json",
+			"iconSmall": "atlantis/creatures/tritonLegionary-small.png",
+			"iconLarge": "atlantis/creatures/tritonLegionary-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.9,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/tritonLegionary-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/tritonLegionary-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/tritonLegionary-attack.wav",
+			"defend": "atlantis/tritonLegionary-defend.wav",
+			"killed": "atlantis/tritonLegionary-killed.wav",
+			"move": "atlantis/tritonLegionary-move.wav",
+			"wince": "atlantis/tritonLegionary-wince.wav"
+		}
+	},
+	"harpooner": {
+		"name": {
+			"singular": "Harpooner",
+			"plural": "Harpooners"
+		},
+		"description": "Harpooners once hunted the great beasts of the deep and now turn their barbed spears on the enemies of Atlantis.",
+		"faction": "atlantis",
+		"level": 2,
+		"cost": {
+			"gold": 110
+		},
+		"attack": 6,
+		"defense": 3,
+		"hitPoints": 10,
+		"speed": 4,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"fightValue": 127,
+		"aiValue": 139,
+		"growth": 9,
+		"advMapAmount": {
+			"min": 16,
+			"max": 30
+		},
+		"shots": 10,
+		"upgrades": [
+			"leviathanHunter"
+		],
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/harpooner.json",
+			"map": "atlantis/map/units/harpooner.json",
+			"iconSmall": "atlantis/creatures/harpooner-small.png",
+			"iconLarge": "atlantis/creatures/harpooner-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.0,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/harpooner-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/harpooner-attack-left.png",
+			"missile": {
+				"projectile": "atlantis/battle/missile-harpoon.json",
+				"attackClimaxFrame": 6,
+				"offset": {
+					"upperX": 45,
+					"upperY": -60,
+					"middleX": 45,
+					"middleY": -60,
+					"lowerX": 45,
+					"lowerY": -60
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"sound": {
+			"attack": "atlantis/harpooner-attack.wav",
+			"defend": "atlantis/harpooner-defend.wav",
+			"killed": "atlantis/harpooner-killed.wav",
+			"move": "atlantis/harpooner-move.wav",
+			"shoot": "atlantis/harpooner-shoot.wav",
+			"wince": "atlantis/harpooner-wince.wav"
+		}
+	},
+	"leviathanHunter": {
+		"name": {
+			"singular": "Leviathan Hunter",
+			"plural": "Leviathan Hunters"
+		},
+		"description": "Leviathan Hunters coat their harpoons with a numbing abyssal venom that can slow even the largest prey.",
+		"faction": "atlantis",
+		"level": 2,
+		"cost": {
+			"gold": 150
+		},
+		"attack": 7,
+		"defense": 4,
+		"hitPoints": 12,
+		"speed": 6,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"fightValue": 115,
+		"aiValue": 184,
+		"growth": 9,
+		"advMapAmount": {
+			"min": 16,
+			"max": 25
+		},
+		"shots": 14,
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"slows": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.slow",
+				"val": 20,
+				"addInfo": [
+					1,
+					0
+				]
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/leviathanHunter.json",
+			"map": "atlantis/map/units/leviathanHunter.json",
+			"iconSmall": "atlantis/creatures/leviathanHunter-small.png",
+			"iconLarge": "atlantis/creatures/leviathanHunter-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.0,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/leviathanHunter-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/leviathanHunter-attack-left.png",
+			"missile": {
+				"projectile": "atlantis/battle/missile-bolt.json",
+				"attackClimaxFrame": 6,
+				"offset": {
+					"upperX": 26,
+					"upperY": -84,
+					"middleX": 29,
+					"middleY": -70,
+					"lowerX": 29,
+					"lowerY": -70
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"sound": {
+			"attack": "atlantis/leviathanHunter-attack.wav",
+			"defend": "atlantis/leviathanHunter-defend.wav",
+			"killed": "atlantis/leviathanHunter-killed.wav",
+			"move": "atlantis/leviathanHunter-move.wav",
+			"shoot": "atlantis/leviathanHunter-shoot.wav",
+			"wince": "atlantis/leviathanHunter-wince.wav"
+		}
+	},
+	"hippocampus": {
+		"name": {
+			"singular": "Hippocampus",
+			"plural": "Hippocampi"
+		},
+		"description": "Hippocampi are swift sea-horses that glide over the waves and the battlefield alike.",
+		"faction": "atlantis",
+		"level": 3,
+		"cost": {
+			"gold": 190
+		},
+		"attack": 7,
+		"defense": 7,
+		"hitPoints": 24,
+		"speed": 7,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"fightValue": 308,
+		"aiValue": 333,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 12,
+			"max": 25
+		},
+		"horde": 3,
+		"doubleWide": true,
+		"upgrades": [
+			"warHippocampus"
+		],
+		"abilities": {
+			"canFly": {
+				"type": "FLYING"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/hippocampus.json",
+			"map": "atlantis/map/units/hippocampus.json",
+			"iconSmall": "atlantis/creatures/hippocampus-small.png",
+			"iconLarge": "atlantis/creatures/hippocampus-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.72,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/hippocampus-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/hippocampus-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/hippocampus-attack.wav",
+			"defend": "atlantis/hippocampus-defend.wav",
+			"killed": "atlantis/hippocampus-killed.wav",
+			"move": "atlantis/hippocampus-move.wav",
+			"wince": "atlantis/hippocampus-wince.wav"
+		}
+	},
+	"warHippocampus": {
+		"name": {
+			"singular": "War Hippocampus",
+			"plural": "War Hippocampi"
+		},
+		"description": "Armoured War Hippocampi strike like a breaking wave and withdraw before the enemy can answer.",
+		"faction": "atlantis",
+		"level": 3,
+		"cost": {
+			"gold": 240
+		},
+		"attack": 9,
+		"defense": 8,
+		"hitPoints": 26,
+		"speed": 9,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"fightValue": 364,
+		"aiValue": 448,
+		"growth": 7,
+		"advMapAmount": {
+			"min": 12,
+			"max": 20
+		},
+		"horde": 3,
+		"doubleWide": true,
+		"abilities": {
+			"canFly": {
+				"type": "FLYING"
+			},
+			"strikeAndReturn": {
+				"type": "RETURN_AFTER_STRIKE"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/warHippocampus.json",
+			"map": "atlantis/map/units/warHippocampus.json",
+			"iconSmall": "atlantis/creatures/warHippocampus-small.png",
+			"iconLarge": "atlantis/creatures/warHippocampus-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.72,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/warHippocampus-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/warHippocampus-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/warHippocampus-attack.wav",
+			"defend": "atlantis/warHippocampus-defend.wav",
+			"killed": "atlantis/warHippocampus-killed.wav",
+			"move": "atlantis/warHippocampus-move.wav",
+			"wince": "atlantis/warHippocampus-wince.wav"
+		}
+	},
+	"orichalcumGuard": {
+		"name": {
+			"singular": "Orichalcum Guard",
+			"plural": "Orichalcum Guards"
+		},
+		"description": "Orichalcum Guards wear armour of the legendary metal that turns aside part of every hostile spell.",
+		"faction": "atlantis",
+		"level": 4,
+		"cost": {
+			"gold": 300
+		},
+		"attack": 10,
+		"defense": 12,
+		"hitPoints": 35,
+		"speed": 5,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"fightValue": 445,
+		"aiValue": 445,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 10,
+			"max": 20
+		},
+		"upgrades": [
+			"orichalcumPraetorian"
+		],
+		"abilities": {
+			"magicResistance": {
+				"type": "MAGIC_RESISTANCE",
+				"val": 10
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/orichalcumGuard.json",
+			"map": "atlantis/map/units/orichalcumGuard.json",
+			"iconSmall": "atlantis/creatures/orichalcumGuard-small.png",
+			"iconLarge": "atlantis/creatures/orichalcumGuard-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.87,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/orichalcumGuard-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/orichalcumGuard-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/orichalcumGuard-attack.wav",
+			"defend": "atlantis/orichalcumGuard-defend.wav",
+			"killed": "atlantis/orichalcumGuard-killed.wav",
+			"move": "atlantis/orichalcumGuard-move.wav",
+			"wince": "atlantis/orichalcumGuard-wince.wav"
+		}
+	},
+	"orichalcumPraetorian": {
+		"name": {
+			"singular": "Orichalcum Praetorian",
+			"plural": "Orichalcum Praetorians"
+		},
+		"description": "Praetorians guard the Hydromancers themselves, and their polished shields deflect arrows as well as magic.",
+		"faction": "atlantis",
+		"level": 4,
+		"cost": {
+			"gold": 400
+		},
+		"attack": 12,
+		"defense": 13,
+		"hitPoints": 40,
+		"speed": 6,
+		"damage": {
+			"min": 7,
+			"max": 10
+		},
+		"fightValue": 588,
+		"aiValue": 588,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 10,
+			"max": 16
+		},
+		"abilities": {
+			"magicResistance": {
+				"type": "MAGIC_RESISTANCE",
+				"val": 20
+			},
+			"rangedDamageReduction": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"subtype": "damageTypeRanged",
+				"val": 25
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/orichalcumPraetorian.json",
+			"map": "atlantis/map/units/orichalcumPraetorian.json",
+			"iconSmall": "atlantis/creatures/orichalcumPraetorian-small.png",
+			"iconLarge": "atlantis/creatures/orichalcumPraetorian-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.95,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/orichalcumPraetorian-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/orichalcumPraetorian-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/orichalcumPraetorian-attack.wav",
+			"defend": "atlantis/orichalcumPraetorian-defend.wav",
+			"killed": "atlantis/orichalcumPraetorian-killed.wav",
+			"move": "atlantis/orichalcumPraetorian-move.wav",
+			"wince": "atlantis/orichalcumPraetorian-wince.wav"
+		}
+	},
+	"oracle": {
+		"name": {
+			"singular": "Oracle",
+			"plural": "Oracles"
+		},
+		"description": "Oracles read the currents of fate and hurl bolts of condensed seawater at those they foresee as enemies.",
+		"faction": "atlantis",
+		"level": 5,
+		"cost": {
+			"gold": 400
+		},
+		"attack": 11,
+		"defense": 8,
+		"hitPoints": 30,
+		"speed": 5,
+		"damage": {
+			"min": 9,
+			"max": 12
+		},
+		"fightValue": 485,
+		"aiValue": 485,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 8,
+			"max": 16
+		},
+		"shots": 12,
+		"upgrades": [
+			"greatOracle"
+		],
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/oracle.json",
+			"map": "atlantis/map/units/oracle.json",
+			"iconSmall": "atlantis/creatures/oracle-small.png",
+			"iconLarge": "atlantis/creatures/oracle-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.0,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/oracle-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/oracle-attack-left.png",
+			"missile": {
+				"projectile": "atlantis/battle/missile-tide.json",
+				"attackClimaxFrame": 6,
+				"offset": {
+					"upperX": 87,
+					"upperY": -99,
+					"middleX": 74,
+					"middleY": -76,
+					"lowerX": 64,
+					"lowerY": -33
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"sound": {
+			"attack": "atlantis/oracle-attack.wav",
+			"defend": "atlantis/oracle-defend.wav",
+			"killed": "atlantis/oracle-killed.wav",
+			"move": "atlantis/oracle-move.wav",
+			"shoot": "atlantis/oracle-shoot.wav",
+			"wince": "atlantis/oracle-wince.wav"
+		}
+	},
+	"greatOracle": {
+		"name": {
+			"singular": "Great Oracle",
+			"plural": "Great Oracles"
+		},
+		"description": "Great Oracles fight as well up close as from afar and can close the wounds of their allies with a healing tide.",
+		"faction": "atlantis",
+		"level": 5,
+		"cost": {
+			"gold": 460
+		},
+		"attack": 12,
+		"defense": 10,
+		"hitPoints": 32,
+		"speed": 7,
+		"damage": {
+			"min": 10,
+			"max": 12
+		},
+		"fightValue": 511,
+		"aiValue": 767,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 8,
+			"max": 12
+		},
+		"shots": 18,
+		"spellPoints": 3,
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY"
+			},
+			"castsCure": {
+				"type": "SPELLCASTER",
+				"subtype": "spell.cure",
+				"val": 2
+			},
+			"castsCount": {
+				"type": "CASTS",
+				"val": 3
+			},
+			"curePower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 50
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/greatOracle.json",
+			"map": "atlantis/map/units/greatOracle.json",
+			"iconSmall": "atlantis/creatures/greatOracle-small.png",
+			"iconLarge": "atlantis/creatures/greatOracle-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.0,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/greatOracle-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/greatOracle-attack-left.png",
+			"missile": {
+				"attackClimaxFrame": 6,
+				"offset": {
+					"upperX": 87,
+					"upperY": -102,
+					"middleX": 82,
+					"middleY": -73,
+					"lowerX": 74,
+					"lowerY": -28
+				},
+				"ray": [
+					{
+						"start": [
+							40,
+							120,
+							200,
+							255
+						],
+						"end": [
+							40,
+							120,
+							200,
+							64
+						]
+					},
+					{
+						"start": [
+							120,
+							214,
+							232,
+							255
+						],
+						"end": [
+							120,
+							214,
+							232,
+							128
+						]
+					},
+					{
+						"start": [
+							226,
+							252,
+							255,
+							255
+						],
+						"end": [
+							226,
+							252,
+							255,
+							255
+						]
+					},
+					{
+						"start": [
+							120,
+							214,
+							232,
+							255
+						],
+						"end": [
+							120,
+							214,
+							232,
+							128
+						]
+					},
+					{
+						"start": [
+							40,
+							120,
+							200,
+							255
+						],
+						"end": [
+							40,
+							120,
+							200,
+							64
+						]
+					}
+				],
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"sound": {
+			"attack": "atlantis/greatOracle-attack.wav",
+			"defend": "atlantis/greatOracle-defend.wav",
+			"killed": "atlantis/greatOracle-killed.wav",
+			"move": "atlantis/greatOracle-move.wav",
+			"shoot": "atlantis/greatOracle-shoot.wav",
+			"wince": "atlantis/greatOracle-wince.wav"
+		}
+	},
+	"kraken": {
+		"name": {
+			"singular": "Kraken",
+			"plural": "Krakens"
+		},
+		"description": "Krakens rise from the trenches to seize their prey and hold it fast in their tentacles.",
+		"faction": "atlantis",
+		"level": 6,
+		"cost": {
+			"gold": 1050
+		},
+		"attack": 15,
+		"defense": 14,
+		"hitPoints": 100,
+		"speed": 6,
+		"damage": {
+			"min": 15,
+			"max": 22
+		},
+		"fightValue": 1751,
+		"aiValue": 2043,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"doubleWide": true,
+		"upgrades": [
+			"deepKraken"
+		],
+		"abilities": {
+			"binds": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.bind",
+				"val": 100
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/kraken.json",
+			"map": "atlantis/map/units/kraken.json",
+			"iconSmall": "atlantis/creatures/kraken-small.png",
+			"iconLarge": "atlantis/creatures/kraken-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.0,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/kraken-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/kraken-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/kraken-attack.wav",
+			"defend": "atlantis/kraken-defend.wav",
+			"killed": "atlantis/kraken-killed.wav",
+			"move": "atlantis/kraken-move.wav",
+			"wince": "atlantis/kraken-wince.wav"
+		}
+	},
+	"deepKraken": {
+		"name": {
+			"singular": "Deep Kraken",
+			"plural": "Deep Krakens"
+		},
+		"description": "Deep Krakens are ancient giants whose flailing tentacles also strike the foes standing beside their chosen victim.",
+		"faction": "atlantis",
+		"level": 6,
+		"cost": {
+			"gold": 1300
+		},
+		"attack": 17,
+		"defense": 16,
+		"hitPoints": 120,
+		"speed": 7,
+		"damage": {
+			"min": 18,
+			"max": 24
+		},
+		"fightValue": 1950,
+		"aiValue": 2275,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 10
+		},
+		"doubleWide": true,
+		"abilities": {
+			"binds": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.bind",
+				"val": 100
+			},
+			"threeHeads": {
+				"type": "THREE_HEADED_ATTACK"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/deepKraken.json",
+			"map": "atlantis/map/units/deepKraken.json",
+			"iconSmall": "atlantis/creatures/deepKraken-small.png",
+			"iconLarge": "atlantis/creatures/deepKraken-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.0,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/deepKraken-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/deepKraken-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/deepKraken-attack.wav",
+			"defend": "atlantis/deepKraken-defend.wav",
+			"killed": "atlantis/deepKraken-killed.wav",
+			"move": "atlantis/deepKraken-move.wav",
+			"wince": "atlantis/deepKraken-wince.wav"
+		}
+	},
+	"leviathan": {
+		"name": {
+			"singular": "Leviathan",
+			"plural": "Leviathans"
+		},
+		"description": "Leviathans are colossal serpents of the abyss whose breath of boiling water scalds two foes standing in a line.",
+		"faction": "atlantis",
+		"level": 7,
+		"cost": {
+			"gold": 2000,
+			"crystal": 1
+		},
+		"attack": 20,
+		"defense": 18,
+		"hitPoints": 190,
+		"speed": 7,
+		"damage": {
+			"min": 35,
+			"max": 50
+		},
+		"fightValue": 3150,
+		"aiValue": 4200,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 4,
+			"max": 10
+		},
+		"doubleWide": true,
+		"upgrades": [
+			"ancientLeviathan"
+		],
+		"abilities": {
+			"breath": {
+				"type": "TWO_HEX_ATTACK_BREATH"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/leviathan.json",
+			"map": "atlantis/map/units/leviathan.json",
+			"iconSmall": "atlantis/creatures/leviathan-small.png",
+			"iconLarge": "atlantis/creatures/leviathan-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.6,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/leviathan-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/leviathan-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/leviathan-attack.wav",
+			"defend": "atlantis/leviathan-defend.wav",
+			"killed": "atlantis/leviathan-killed.wav",
+			"move": "atlantis/leviathan-move.wav",
+			"wince": "atlantis/leviathan-wince.wav"
+		}
+	},
+	"ancientLeviathan": {
+		"name": {
+			"singular": "Ancient Leviathan",
+			"plural": "Ancient Leviathans"
+		},
+		"description": "Ancient Leviathans are older than Atlantis itself, untouched by Water magic and deaf to every spell of the mind.",
+		"faction": "atlantis",
+		"level": 7,
+		"cost": {
+			"gold": 3800,
+			"crystal": 2
+		},
+		"attack": 26,
+		"defense": 24,
+		"hitPoints": 300,
+		"speed": 9,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"fightValue": 5971,
+		"aiValue": 8268,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"doubleWide": true,
+		"abilities": {
+			"breath": {
+				"type": "TWO_HEX_ATTACK_BREATH"
+			},
+			"waterImmunity": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"subtype": "spellSchool.water"
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY"
+			}
+		},
+		"graphics": {
+			"animation": "atlantis/battle/ancientLeviathan.json",
+			"map": "atlantis/map/units/ancientLeviathan.json",
+			"iconSmall": "atlantis/creatures/ancientLeviathan-small.png",
+			"iconLarge": "atlantis/creatures/ancientLeviathan-large.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 0.6,
+				"attack": 1.0,
+				"idle": 10.0
+			},
+			"mapAttackFromRight": "atlantis/creatures/ancientLeviathan-attack-right.png",
+			"mapAttackFromLeft": "atlantis/creatures/ancientLeviathan-attack-left.png"
+		},
+		"sound": {
+			"attack": "atlantis/ancientLeviathan-attack.wav",
+			"defend": "atlantis/ancientLeviathan-defend.wav",
+			"killed": "atlantis/ancientLeviathan-killed.wav",
+			"move": "atlantis/ancientLeviathan-move.wav",
+			"wince": "atlantis/ancientLeviathan-wince.wav"
+		}
+	}
+}

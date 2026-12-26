@@ -1,0 +1,11 @@
+{
+	"basepath": "atlantis/town/buildings/frames/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"castle.png"
+			]
+		}
+	]
+}

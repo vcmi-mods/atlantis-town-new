@@ -1,0 +1,15 @@
+{
+	"name": "Harp building jingle",
+	"description": "Plays a harp jingle in the key of the Atlantis town theme when a building is built. VCMI has one building sound for all towns, so this option changes it in every town.",
+	"author": "Smismas",
+	"contact": "https://github.com/Smismas/atlantis-town",
+	"licenseName": "CC BY-NC-SA 4.0",
+	"licenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+	"version": "1.0.0",
+	"modType": "Sounds",
+	"keepDisabled": true,
+	"polish": {
+		"name": "Harfowy jingiel budowy",
+		"description": "Po wybudowaniu budynku gra jingiel harfy w tonacji motywu Atlantydy. VCMI ma jeden dźwięk budowy dla wszystkich miast, więc ta opcja zmienia go w każdym mieście."
+	}
+}

@@ -1,0 +1,833 @@
+{
+	"thalassor": {
+		"class": "tidewarden",
+		"female": false,
+		"texts": {
+			"name": "Thalassor",
+			"biography": "Thalassor rose from the ranks of the Triton legion to command its oldest cohort. He still drills his soldiers himself at every low tide.",
+			"specialty": {
+				"name": "Tritons",
+				"description": "Creature bonus: Tritons",
+				"tooltip": "{Tritons}\n\nAttack and Defense of Tritons and Triton Legionaries grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/thalassor-large.png",
+			"small": "atlantis/heroes/thalassor-small.png",
+			"specialtyLarge": "atlantis/heroes/thalassor-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/thalassor-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "triton"
+		}
+	},
+	"nerissa": {
+		"class": "tidewarden",
+		"female": true,
+		"texts": {
+			"name": "Nerissa",
+			"biography": "Nerissa once hunted sea serpents for the dome markets. Now she teaches the harpooners to strike from the waves.",
+			"specialty": {
+				"name": "Harpooners",
+				"description": "Creature bonus: Harpooners",
+				"tooltip": "{Harpooners}\n\nAttack and Defense of Harpooners and Leviathan Hunters grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/nerissa-large.png",
+			"small": "atlantis/heroes/nerissa-small.png",
+			"specialtyLarge": "atlantis/heroes/nerissa-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/nerissa-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "harpooner"
+		}
+	},
+	"kordax": {
+		"class": "tidewarden",
+		"female": false,
+		"texts": {
+			"name": "Kordax",
+			"biography": "Kordax broke his first hippocampus before he could walk on land. His riders charge where the surf is wildest.",
+			"specialty": {
+				"name": "Hippocampi",
+				"description": "Creature bonus: Hippocampi",
+				"tooltip": "{Hippocampi}\n\nAttack and Defense of Hippocampi and War Hippocampi grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/kordax-large.png",
+			"small": "atlantis/heroes/kordax-small.png",
+			"specialtyLarge": "atlantis/heroes/kordax-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/kordax-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "tactics",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "hippocampus"
+		}
+	},
+	"aegira": {
+		"class": "tidewarden",
+		"female": true,
+		"texts": {
+			"name": "Aegira",
+			"biography": "Aegira forged her own orichalcum plate in the deep foundries. The Guards follow her as the first among smiths.",
+			"specialty": {
+				"name": "Orichalcum Guards",
+				"description": "Creature bonus: Orichalcum Guards",
+				"tooltip": "{Orichalcum Guards}\n\nAttack and Defense of Orichalcum Guards and Orichalcum Praetorians grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/aegira-large.png",
+			"small": "atlantis/heroes/aegira-small.png",
+			"specialtyLarge": "atlantis/heroes/aegira-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/aegira-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "orichalcumGuard"
+		}
+	},
+	"pelagon": {
+		"class": "tidewarden",
+		"female": false,
+		"texts": {
+			"name": "Pelagon",
+			"biography": "Pelagon charted the currents between the dome and the surface. No captain of Atlantis reaches the shore faster.",
+			"specialty": {
+				"name": "Navigation",
+				"description": "Skill bonus: Navigation",
+				"tooltip": "{Navigation}\n\nHeroes with the Navigation skill gain extra movement at sea that grows with the hero level."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/pelagon-large.png",
+			"small": "atlantis/heroes/pelagon-small.png",
+			"specialtyLarge": "atlantis/heroes/pelagon-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/pelagon-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "navigation",
+				"level": "advanced"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"navigationSpecialty": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementSea",
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 1500,
+						"stepSize": 1
+					},
+					"limiters": {
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SECONDARY_SKILL",
+						"bonusSourceID": "navigation"
+					}
+				}
+			}
+		}
+	},
+	"ithera": {
+		"class": "tidewarden",
+		"female": true,
+		"texts": {
+			"name": "Ithera",
+			"biography": "Ithera tests every suit of armour with her own blade before it leaves the forge. Her soldiers trust their plate more than their luck.",
+			"specialty": {
+				"name": "Armorer",
+				"description": "Skill bonus: Armorer",
+				"tooltip": "{Armorer}\n\nReceives a 5% per level bonus to the Armorer skill."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/ithera-large.png",
+			"small": "atlantis/heroes/ithera-small.png",
+			"specialtyLarge": "atlantis/heroes/ithera-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/ithera-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "resistance",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"secondary": "armorer"
+		}
+	},
+	"doros": {
+		"class": "tidewarden",
+		"female": false,
+		"texts": {
+			"name": "Doros",
+			"biography": "Doros owns the crystal mines along the drowned cliffs. His wealth keeps the light of the dome burning.",
+			"specialty": {
+				"name": "Crystal",
+				"description": "+1 Crystal each day",
+				"tooltip": "{Crystal}\n\nAdds 1 crystal to your treasury each day."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/doros-large.png",
+			"small": "atlantis/heroes/doros-small.png",
+			"specialtyLarge": "atlantis/heroes/doros-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/doros-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "navigation",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"crystal": {
+					"subtype": "resource.crystal",
+					"type": "GENERATE_RESOURCE",
+					"val": 1
+				}
+			}
+		}
+	},
+	"melantha": {
+		"class": "tidewarden",
+		"female": true,
+		"texts": {
+			"name": "Melantha",
+			"biography": "Melantha speaks to the krakens of the trenches in a tongue older than Atlantis. They rise when she calls.",
+			"specialty": {
+				"name": "Krakens",
+				"description": "Creature bonus: Krakens",
+				"tooltip": "{Krakens}\n\nAttack and Defense of Krakens and Deep Krakens grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/melantha-large.png",
+			"small": "atlantis/heroes/melantha-small.png",
+			"specialtyLarge": "atlantis/heroes/melantha-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/melantha-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "tactics",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "kraken"
+		}
+	},
+	"ysmera": {
+		"class": "hydromancer",
+		"female": true,
+		"spellbook": [
+			"bless"
+		],
+		"texts": {
+			"name": "Ysmera",
+			"biography": "Ysmera was the youngest seer ever admitted to the Temple of the Oracle. Her visions guide the councils of the dome.",
+			"specialty": {
+				"name": "Oracles",
+				"description": "Creature bonus: Oracles",
+				"tooltip": "{Oracles}\n\nAttack and Defense of Oracles and Great Oracles grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/ysmera-large.png",
+			"small": "atlantis/heroes/ysmera-small.png",
+			"specialtyLarge": "atlantis/heroes/ysmera-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/ysmera-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "oracle"
+		}
+	},
+	"valdrin": {
+		"class": "hydromancer",
+		"female": false,
+		"spellbook": [
+			"iceBolt"
+		],
+		"texts": {
+			"name": "Valdrin",
+			"biography": "Valdrin learned to freeze the water of the abyss into spears. His bolts pierce armour as easily as foam.",
+			"specialty": {
+				"name": "Ice Bolt",
+				"description": "Spell bonus: Ice Bolt",
+				"tooltip": "{Ice Bolt}\n\nCasts Ice Bolt with increased effect, based on the hero level compared to the level of the target unit."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/valdrin-large.png",
+			"small": "atlantis/heroes/valdrin-small.png",
+			"specialtyLarge": "atlantis/heroes/valdrin-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/valdrin-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "iceBolt"
+		}
+	},
+	"sereth": {
+		"class": "hydromancer",
+		"female": true,
+		"spellbook": [
+			"frostRing"
+		],
+		"texts": {
+			"name": "Sereth",
+			"biography": "Sereth guards the cold vents at the edge of the dome. Enemies who come too close are caught in a ring of ice.",
+			"specialty": {
+				"name": "Frost Ring",
+				"description": "Spell bonus: Frost Ring",
+				"tooltip": "{Frost Ring}\n\nCasts Frost Ring with increased effect, based on the hero level compared to the level of the target unit."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/sereth-large.png",
+			"small": "atlantis/heroes/sereth-small.png",
+			"specialtyLarge": "atlantis/heroes/sereth-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/sereth-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "frostRing"
+		}
+	},
+	"nautilos": {
+		"class": "hydromancer",
+		"female": false,
+		"spellbook": [
+			"dispel"
+		],
+		"texts": {
+			"name": "Nautilos",
+			"biography": "Nautilos spent a decade alone in the deepest trench to earn the trust of the leviathans. He returned with a herd behind him.",
+			"specialty": {
+				"name": "Leviathans",
+				"description": "Creature bonus: Leviathans",
+				"tooltip": "{Leviathans}\n\nAttack and Defense of Leviathans and Ancient Leviathans grow with the hero level, and they gain +1 Speed."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/nautilos-large.png",
+			"small": "atlantis/heroes/nautilos-small.png",
+			"specialtyLarge": "atlantis/heroes/nautilos-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/nautilos-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"creature": "leviathan"
+		}
+	},
+	"calydra": {
+		"class": "hydromancer",
+		"female": true,
+		"spellbook": [
+			"weakness"
+		],
+		"texts": {
+			"name": "Calydra",
+			"biography": "Calydra draws power from the slow pulse of the tides. Her reserves of magic seem as deep as the ocean.",
+			"specialty": {
+				"name": "Mysticism",
+				"description": "Skill bonus: Mysticism",
+				"tooltip": "{Mysticism}\n\nReceives a 5% per level bonus to the Mysticism skill."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/calydra-large.png",
+			"small": "atlantis/heroes/calydra-small.png",
+			"specialtyLarge": "atlantis/heroes/calydra-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/calydra-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"secondary": "mysticism"
+		}
+	},
+	"theron": {
+		"class": "hydromancer",
+		"female": false,
+		"spellbook": [
+			"cure"
+		],
+		"texts": {
+			"name": "Theron",
+			"biography": "Theron leads the healers of the dome hospitals. Wounded soldiers say his touch feels like warm water.",
+			"specialty": {
+				"name": "Cure",
+				"description": "Spell bonus: Cure",
+				"tooltip": "{Cure}\n\nCasts Cure with increased effect, based on the hero level compared to the level of the target unit."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/theron-large.png",
+			"small": "atlantis/heroes/theron-small.png",
+			"specialtyLarge": "atlantis/heroes/theron-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/theron-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "cure"
+		}
+	},
+	"lysara": {
+		"class": "hydromancer",
+		"female": true,
+		"spellbook": [
+			"protectWater"
+		],
+		"texts": {
+			"name": "Lysara",
+			"biography": "Lysara keeps the great index of the Archive in her memory. No formula escapes her once she has read it.",
+			"specialty": {
+				"name": "Intelligence",
+				"description": "Skill bonus: Intelligence",
+				"tooltip": "{Intelligence}\n\nReceives a 5% per level bonus to the Intelligence skill."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/lysara-large.png",
+			"small": "atlantis/heroes/lysara-small.png",
+			"specialtyLarge": "atlantis/heroes/lysara-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/lysara-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "intelligence",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"secondary": "intelligence"
+		}
+	},
+	"ambros": {
+		"class": "hydromancer",
+		"female": false,
+		"spellbook": [
+			"summonBoat"
+		],
+		"texts": {
+			"name": "Ambros",
+			"biography": "Ambros runs the guild of tide merchants. His fleets carry the treasures of Atlantis to every coast.",
+			"specialty": {
+				"name": "Gold",
+				"description": "+350 gold each day",
+				"tooltip": "{Gold}\n\nAdds 350 gold to your treasury each day."
+			}
+		},
+		"images": {
+			"large": "atlantis/heroes/ambros-large.png",
+			"small": "atlantis/heroes/ambros-small.png",
+			"specialtyLarge": "atlantis/heroes/ambros-specialty-large.png",
+			"specialtySmall": "atlantis/heroes/ambros-specialty-small.png"
+		},
+		"army": [
+			{
+				"creature": "triton",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "harpooner",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "hippocampus",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "estates",
+				"level": "basic"
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"subtype": "resource.gold",
+					"type": "GENERATE_RESOURCE",
+					"val": 350
+				}
+			}
+		}
+	}
+}

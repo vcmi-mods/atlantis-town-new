@@ -1,0 +1,181 @@
+{
+	"basepath": "atlantis/town/hall-icons/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "00-mageGuild1.png"
+		},
+		{
+			"frame": 1,
+			"file": "01-mageGuild2.png"
+		},
+		{
+			"frame": 2,
+			"file": "02-mageGuild3.png"
+		},
+		{
+			"frame": 3,
+			"file": "03-mageGuild4.png"
+		},
+		{
+			"frame": 4,
+			"file": "04-mageGuild5.png"
+		},
+		{
+			"frame": 5,
+			"file": "05-tavern.png"
+		},
+		{
+			"frame": 6,
+			"file": "06-shipyard.png"
+		},
+		{
+			"frame": 7,
+			"file": "07-fort.png"
+		},
+		{
+			"frame": 8,
+			"file": "08-citadel.png"
+		},
+		{
+			"frame": 9,
+			"file": "09-castle.png"
+		},
+		{
+			"frame": 10,
+			"file": "10-villageHall.png"
+		},
+		{
+			"frame": 11,
+			"file": "11-townHall.png"
+		},
+		{
+			"frame": 12,
+			"file": "12-cityHall.png"
+		},
+		{
+			"frame": 13,
+			"file": "13-capitol.png"
+		},
+		{
+			"frame": 14,
+			"file": "14-marketplace.png"
+		},
+		{
+			"frame": 15,
+			"file": "15-resourceSilo.png"
+		},
+		{
+			"frame": 16,
+			"file": "16-blacksmith.png"
+		},
+		{
+			"frame": 17,
+			"file": "17-special1.png"
+		},
+		{
+			"frame": 18,
+			"file": "18-horde1.png"
+		},
+		{
+			"frame": 19,
+			"file": "19-horde1Upgr.png"
+		},
+		{
+			"frame": 20,
+			"file": "20-ship.png"
+		},
+		{
+			"frame": 21,
+			"file": "21-special2.png"
+		},
+		{
+			"frame": 22,
+			"file": "22-special3.png"
+		},
+		{
+			"frame": 23,
+			"file": "23-unused.png"
+		},
+		{
+			"frame": 24,
+			"file": "24-horde2.png"
+		},
+		{
+			"frame": 25,
+			"file": "25-horde2Upgr.png"
+		},
+		{
+			"frame": 26,
+			"file": "26-grail.png"
+		},
+		{
+			"frame": 27,
+			"file": "27-unused.png"
+		},
+		{
+			"frame": 28,
+			"file": "28-unused.png"
+		},
+		{
+			"frame": 29,
+			"file": "29-unused.png"
+		},
+		{
+			"frame": 30,
+			"file": "30-dwellingLvl1.png"
+		},
+		{
+			"frame": 31,
+			"file": "31-dwellingLvl2.png"
+		},
+		{
+			"frame": 32,
+			"file": "32-dwellingLvl3.png"
+		},
+		{
+			"frame": 33,
+			"file": "33-dwellingLvl4.png"
+		},
+		{
+			"frame": 34,
+			"file": "34-dwellingLvl5.png"
+		},
+		{
+			"frame": 35,
+			"file": "35-dwellingLvl6.png"
+		},
+		{
+			"frame": 36,
+			"file": "36-dwellingLvl7.png"
+		},
+		{
+			"frame": 37,
+			"file": "37-dwellingUpLvl1.png"
+		},
+		{
+			"frame": 38,
+			"file": "38-dwellingUpLvl2.png"
+		},
+		{
+			"frame": 39,
+			"file": "39-dwellingUpLvl3.png"
+		},
+		{
+			"frame": 40,
+			"file": "40-dwellingUpLvl4.png"
+		},
+		{
+			"frame": 41,
+			"file": "41-dwellingUpLvl5.png"
+		},
+		{
+			"frame": 42,
+			"file": "42-dwellingUpLvl6.png"
+		},
+		{
+			"frame": 43,
+			"file": "43-dwellingUpLvl7.png"
+		}
+	]
+}

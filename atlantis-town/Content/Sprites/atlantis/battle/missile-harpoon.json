@@ -1,0 +1,19 @@
+{
+	"basepath": "atlantis/battle/missiles/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"harpoon-0.png",
+				"harpoon-1.png",
+				"harpoon-2.png",
+				"harpoon-3.png",
+				"harpoon-4.png",
+				"harpoon-5.png",
+				"harpoon-6.png",
+				"harpoon-7.png",
+				"harpoon-8.png"
+			]
+		}
+	]
+}

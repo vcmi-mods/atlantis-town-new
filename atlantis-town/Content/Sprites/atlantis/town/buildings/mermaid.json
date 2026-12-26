@@ -1,0 +1,37 @@
+{
+	"basepath": "atlantis/town/buildings/frames/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"mermaid.png",
+				"mermaid-01.png",
+				"mermaid-02.png",
+				"mermaid-03.png",
+				"mermaid-04.png",
+				"mermaid-05.png",
+				"mermaid-06.png",
+				"mermaid-07.png",
+				"mermaid-08.png",
+				"mermaid-09.png",
+				"mermaid-10.png",
+				"mermaid-11.png",
+				"mermaid-12.png",
+				"mermaid-13.png",
+				"mermaid-14.png",
+				"mermaid-15.png",
+				"mermaid-16.png",
+				"mermaid-17.png",
+				"mermaid-18.png",
+				"mermaid-19.png",
+				"mermaid-20.png",
+				"mermaid-21.png",
+				"mermaid-22.png",
+				"mermaid-23.png",
+				"mermaid-24.png",
+				"mermaid-25.png",
+				"mermaid-26.png"
+			]
+		}
+	]
+}

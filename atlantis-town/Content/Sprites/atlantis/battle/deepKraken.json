@@ -1,0 +1,160 @@
+{
+	"basepath": "atlantis/battle/deepKraken/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"walk-00.png",
+				"walk-01.png",
+				"walk-02.png",
+				"walk-03.png",
+				"walk-04.png",
+				"walk-05.png",
+				"walk-06.png",
+				"walk-07.png"
+			]
+		},
+		{
+			"group": 1,
+			"frames": [
+				"fidget-00.png",
+				"fidget-01.png",
+				"fidget-02.png",
+				"fidget-03.png",
+				"fidget-04.png",
+				"fidget-05.png",
+				"fidget-06.png",
+				"fidget-07.png",
+				"fidget-08.png",
+				"fidget-09.png"
+			]
+		},
+		{
+			"group": 2,
+			"frames": [
+				"hold-00.png",
+				"hold-01.png",
+				"hold-02.png",
+				"hold-03.png",
+				"hold-04.png",
+				"hold-05.png",
+				"hold-06.png",
+				"hold-05.png",
+				"hold-04.png",
+				"hold-03.png",
+				"hold-02.png",
+				"hold-01.png"
+			]
+		},
+		{
+			"group": 3,
+			"frames": [
+				"hit-00.png",
+				"hit-01.png",
+				"hit-02.png",
+				"hit-03.png",
+				"hit-04.png",
+				"hit-05.png"
+			]
+		},
+		{
+			"group": 4,
+			"frames": [
+				"defend-00.png",
+				"defend-01.png",
+				"defend-02.png",
+				"defend-03.png",
+				"defend-04.png",
+				"defend-05.png",
+				"defend-06.png",
+				"defend-07.png"
+			]
+		},
+		{
+			"group": 5,
+			"frames": [
+				"death-00.png",
+				"death-01.png",
+				"death-02.png",
+				"death-03.png",
+				"death-04.png",
+				"death-05.png",
+				"death-06.png",
+				"death-07.png"
+			]
+		},
+		{
+			"group": 7,
+			"frames": [
+				"turnl-00.png",
+				"turnl-01.png"
+			]
+		},
+		{
+			"group": 8,
+			"frames": [
+				"turnr-00.png",
+				"turnr-01.png"
+			]
+		},
+		{
+			"group": 11,
+			"frames": [
+				"attackup-00.png",
+				"attackup-01.png",
+				"attackup-02.png",
+				"attackup-03.png",
+				"attackup-04.png",
+				"attackup-05.png",
+				"attackup-06.png",
+				"attackup-07.png",
+				"attackup-08.png",
+				"attackup-09.png"
+			]
+		},
+		{
+			"group": 12,
+			"frames": [
+				"attack-00.png",
+				"attack-01.png",
+				"attack-02.png",
+				"attack-03.png",
+				"attack-04.png",
+				"attack-05.png",
+				"attack-06.png",
+				"attack-07.png",
+				"attack-08.png",
+				"attack-09.png"
+			]
+		},
+		{
+			"group": 13,
+			"frames": [
+				"attackdown-00.png",
+				"attackdown-01.png",
+				"attackdown-02.png",
+				"attackdown-03.png",
+				"attackdown-04.png",
+				"attackdown-05.png",
+				"attackdown-06.png",
+				"attackdown-07.png",
+				"attackdown-08.png",
+				"attackdown-09.png"
+			]
+		},
+		{
+			"group": 20,
+			"frames": [
+				"start-00.png",
+				"start-01.png"
+			]
+		},
+		{
+			"group": 21,
+			"frames": [
+				"end-00.png",
+				"end-01.png"
+			]
+		}
+	]
+}

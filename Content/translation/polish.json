@@ -221,5 +221,8 @@
 	"hero.atlantyda-town.ysmera.specialty.name": "Wyrocznie",
 	"hero.atlantyda-town.ysmera.specialty.tooltip": "{Wyrocznie}\n\nPremia dla jednostek: Wyrocznie oraz Wielkie Wyrocznie. Ich Atak i Obrona rosną wraz z poziomem bohatera, a Szybkość zwiększa się o 1.",
 	"heroClass.atlantyda-town.hydromancer.name": "Hydromanta",
-	"heroClass.atlantyda-town.tidewarden.name": "Strażnik Fal"
+	"heroClass.atlantyda-town.tidewarden.name": "Strażnik Fal",
+	"mod.name": "Atlantyda",
+	"mod.harpjingle.name": "Harfowy jingiel budowy",
+	"mod.harpjingle.description": "Po wybudowaniu budynku gra jingiel harfy w tonacji motywu Atlantydy. VCMI ma jeden dźwięk budowy dla wszystkich miast, więc ta opcja zmienia go w każdym mieście."
 }

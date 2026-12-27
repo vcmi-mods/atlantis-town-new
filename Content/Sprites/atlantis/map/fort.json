@@ -1,9 +1,9 @@
 {
-	"basepath": "atlantis/map/frames/",
-	"sequences": [
+	"basepath" : "atlantis/map/frames/",
+	"sequences" : [
 		{
-			"group": 0,
-			"frames": [
+			"group" : 0,
+			"frames" : [
 				"fort.png"
 			]
 		}

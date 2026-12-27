@@ -1,162 +1,162 @@
 {
-	"tidewarden": {
-		"name": "Tidewarden",
-		"faction": "atlantis",
-		"affinity": "might",
-		"commander": "zealot",
-		"animation": {
-			"battle": {
-				"male": "CH00.DEF",
-				"female": "CH01.DEF"
+	"tidewarden" : {
+		"name" : "Tidewarden",
+		"faction" : "atlantis",
+		"affinity" : "might",
+		"commander" : "zealot",
+		"animation" : {
+			"battle" : {
+				"male" : "CH00.DEF",
+				"female" : "CH01.DEF"
 			}
 		},
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "AH00_.def",
-					"editorAnimation": "AH00_E.def"
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "AH00_.def",
+					"editorAnimation" : "AH00_E.def"
 				}
 			}
 		},
-		"primarySkills": {
-			"attack": 2,
-			"defence": 2,
-			"spellpower": 1,
-			"knowledge": 1
+		"primarySkills" : {
+			"attack" : 2,
+			"defence" : 2,
+			"spellpower" : 1,
+			"knowledge" : 1
 		},
-		"lowLevelChance": {
-			"attack": 30,
-			"defence": 40,
-			"spellpower": 15,
-			"knowledge": 15
+		"lowLevelChance" : {
+			"attack" : 30,
+			"defence" : 40,
+			"spellpower" : 15,
+			"knowledge" : 15
 		},
-		"highLevelChance": {
-			"attack": 30,
-			"defence": 30,
-			"spellpower": 20,
-			"knowledge": 20
+		"highLevelChance" : {
+			"attack" : 30,
+			"defence" : 30,
+			"spellpower" : 20,
+			"knowledge" : 20
 		},
-		"secondarySkills": {
-			"pathfinding": 5,
-			"archery": 5,
-			"logistics": 5,
-			"scouting": 2,
-			"diplomacy": 2,
-			"navigation": 8,
-			"leadership": 8,
-			"wisdom": 5,
-			"mysticism": 2,
-			"luck": 2,
-			"ballistics": 2,
-			"eagleEye": 2,
-			"estates": 2,
-			"fireMagic": 1,
-			"airMagic": 2,
-			"waterMagic": 5,
-			"earthMagic": 2,
-			"scholar": 2,
-			"tactics": 8,
-			"artillery": 2,
-			"learning": 5,
-			"offence": 8,
-			"armorer": 8,
-			"intelligence": 2,
-			"sorcery": 2,
-			"resistance": 5,
-			"firstAid": 2
+		"secondarySkills" : {
+			"pathfinding" : 5,
+			"archery" : 5,
+			"logistics" : 5,
+			"scouting" : 2,
+			"diplomacy" : 2,
+			"navigation" : 8,
+			"leadership" : 8,
+			"wisdom" : 5,
+			"mysticism" : 2,
+			"luck" : 2,
+			"ballistics" : 2,
+			"eagleEye" : 2,
+			"estates" : 2,
+			"fireMagic" : 1,
+			"airMagic" : 2,
+			"waterMagic" : 5,
+			"earthMagic" : 2,
+			"scholar" : 2,
+			"tactics" : 8,
+			"artillery" : 2,
+			"learning" : 5,
+			"offence" : 8,
+			"armorer" : 8,
+			"intelligence" : 2,
+			"sorcery" : 2,
+			"resistance" : 5,
+			"firstAid" : 2
 		},
-		"defaultTavern": 5,
-		"tavern": {
-			"castle": 6,
-			"rampart": 6,
-			"tower": 6,
-			"inferno": 5,
-			"necropolis": 5,
-			"dungeon": 5,
-			"stronghold": 6,
-			"fortress": 6,
-			"conflux": 6,
-			"atlantis": 6
+		"defaultTavern" : 5,
+		"tavern" : {
+			"castle" : 6,
+			"rampart" : 6,
+			"tower" : 6,
+			"inferno" : 5,
+			"necropolis" : 5,
+			"dungeon" : 5,
+			"stronghold" : 6,
+			"fortress" : 6,
+			"conflux" : 6,
+			"atlantis" : 6
 		}
 	},
-	"hydromancer": {
-		"name": "Hydromancer",
-		"faction": "atlantis",
-		"affinity": "magic",
-		"commander": "archMage",
-		"animation": {
-			"battle": {
-				"male": "CH05.DEF",
-				"female": "CH04.DEF"
+	"hydromancer" : {
+		"name" : "Hydromancer",
+		"faction" : "atlantis",
+		"affinity" : "magic",
+		"commander" : "archMage",
+		"animation" : {
+			"battle" : {
+				"male" : "CH05.DEF",
+				"female" : "CH04.DEF"
 			}
 		},
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "AH05_.def",
-					"editorAnimation": "AH05_E.def"
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "AH05_.def",
+					"editorAnimation" : "AH05_E.def"
 				}
 			}
 		},
-		"primarySkills": {
-			"attack": 0,
-			"defence": 1,
-			"spellpower": 2,
-			"knowledge": 2
+		"primarySkills" : {
+			"attack" : 0,
+			"defence" : 1,
+			"spellpower" : 2,
+			"knowledge" : 2
 		},
-		"lowLevelChance": {
-			"attack": 10,
-			"defence": 15,
-			"spellpower": 35,
-			"knowledge": 40
+		"lowLevelChance" : {
+			"attack" : 10,
+			"defence" : 15,
+			"spellpower" : 35,
+			"knowledge" : 40
 		},
-		"highLevelChance": {
-			"attack": 20,
-			"defence": 20,
-			"spellpower": 30,
-			"knowledge": 30
+		"highLevelChance" : {
+			"attack" : 20,
+			"defence" : 20,
+			"spellpower" : 30,
+			"knowledge" : 30
 		},
-		"secondarySkills": {
-			"pathfinding": 2,
-			"archery": 2,
-			"logistics": 2,
-			"scouting": 2,
-			"diplomacy": 5,
-			"navigation": 5,
-			"leadership": 2,
-			"wisdom": 8,
-			"mysticism": 8,
-			"luck": 2,
-			"ballistics": 2,
-			"eagleEye": 5,
-			"estates": 2,
-			"fireMagic": 1,
-			"airMagic": 5,
-			"waterMagic": 8,
-			"earthMagic": 5,
-			"scholar": 5,
-			"tactics": 2,
-			"artillery": 2,
-			"learning": 5,
-			"offence": 2,
-			"armorer": 2,
-			"intelligence": 8,
-			"sorcery": 5,
-			"resistance": 2,
-			"firstAid": 5
+		"secondarySkills" : {
+			"pathfinding" : 2,
+			"archery" : 2,
+			"logistics" : 2,
+			"scouting" : 2,
+			"diplomacy" : 5,
+			"navigation" : 5,
+			"leadership" : 2,
+			"wisdom" : 8,
+			"mysticism" : 8,
+			"luck" : 2,
+			"ballistics" : 2,
+			"eagleEye" : 5,
+			"estates" : 2,
+			"fireMagic" : 1,
+			"airMagic" : 5,
+			"waterMagic" : 8,
+			"earthMagic" : 5,
+			"scholar" : 5,
+			"tactics" : 2,
+			"artillery" : 2,
+			"learning" : 5,
+			"offence" : 2,
+			"armorer" : 2,
+			"intelligence" : 8,
+			"sorcery" : 5,
+			"resistance" : 2,
+			"firstAid" : 5
 		},
-		"defaultTavern": 5,
-		"tavern": {
-			"castle": 6,
-			"rampart": 6,
-			"tower": 6,
-			"inferno": 5,
-			"necropolis": 5,
-			"dungeon": 5,
-			"stronghold": 5,
-			"fortress": 6,
-			"conflux": 6,
-			"atlantis": 6
+		"defaultTavern" : 5,
+		"tavern" : {
+			"castle" : 6,
+			"rampart" : 6,
+			"tower" : 6,
+			"inferno" : 5,
+			"necropolis" : 5,
+			"dungeon" : 5,
+			"stronghold" : 5,
+			"fortress" : 6,
+			"conflux" : 6,
+			"atlantis" : 6
 		}
 	}
 }

@@ -1,9 +1,9 @@
 {
-	"basepath": "atlantis/battle/ancientLeviathan/",
-	"sequences": [
+	"basepath" : "atlantis/battle/ancientLeviathan/",
+	"sequences" : [
 		{
-			"group": 0,
-			"frames": [
+			"group" : 0,
+			"frames" : [
 				"walk-00.png",
 				"walk-01.png",
 				"walk-02.png",
@@ -15,8 +15,8 @@
 			]
 		},
 		{
-			"group": 1,
-			"frames": [
+			"group" : 1,
+			"frames" : [
 				"fidget-00.png",
 				"fidget-01.png",
 				"fidget-02.png",
@@ -30,8 +30,8 @@
 			]
 		},
 		{
-			"group": 2,
-			"frames": [
+			"group" : 2,
+			"frames" : [
 				"hold-00.png",
 				"hold-01.png",
 				"hold-02.png",
@@ -47,8 +47,8 @@
 			]
 		},
 		{
-			"group": 3,
-			"frames": [
+			"group" : 3,
+			"frames" : [
 				"hit-00.png",
 				"hit-01.png",
 				"hit-02.png",
@@ -58,8 +58,8 @@
 			]
 		},
 		{
-			"group": 4,
-			"frames": [
+			"group" : 4,
+			"frames" : [
 				"defend-00.png",
 				"defend-01.png",
 				"defend-02.png",
@@ -71,8 +71,8 @@
 			]
 		},
 		{
-			"group": 5,
-			"frames": [
+			"group" : 5,
+			"frames" : [
 				"death-00.png",
 				"death-01.png",
 				"death-02.png",
@@ -84,22 +84,22 @@
 			]
 		},
 		{
-			"group": 7,
-			"frames": [
+			"group" : 7,
+			"frames" : [
 				"turnl-00.png",
 				"turnl-01.png"
 			]
 		},
 		{
-			"group": 8,
-			"frames": [
+			"group" : 8,
+			"frames" : [
 				"turnr-00.png",
 				"turnr-01.png"
 			]
 		},
 		{
-			"group": 11,
-			"frames": [
+			"group" : 11,
+			"frames" : [
 				"attackup-00.png",
 				"attackup-01.png",
 				"attackup-02.png",
@@ -113,8 +113,8 @@
 			]
 		},
 		{
-			"group": 12,
-			"frames": [
+			"group" : 12,
+			"frames" : [
 				"attack-00.png",
 				"attack-01.png",
 				"attack-02.png",
@@ -128,8 +128,8 @@
 			]
 		},
 		{
-			"group": 13,
-			"frames": [
+			"group" : 13,
+			"frames" : [
 				"attackdown-00.png",
 				"attackdown-01.png",
 				"attackdown-02.png",
@@ -143,15 +143,15 @@
 			]
 		},
 		{
-			"group": 20,
-			"frames": [
+			"group" : 20,
+			"frames" : [
 				"start-00.png",
 				"start-01.png"
 			]
 		},
 		{
-			"group": 21,
-			"frames": [
+			"group" : 21,
+			"frames" : [
 				"end-00.png",
 				"end-01.png"
 			]

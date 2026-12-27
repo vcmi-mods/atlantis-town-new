@@ -1,301 +1,301 @@
 {
-	"atlantis": {
-		"name": "Atlantis",
-		"description": "Atlantis was an empire of mage-engineers that sank beneath the sea, yet endured under a crystal dome in the depths. It is ruled by the Hydromancer caste. Tritons and hippocampus riders fill its ranks, and its cities are guarded by armour of orichalcum, a metal that turns magic aside. Now the waters are receding, and Atlantis returns to the shores.",
-		"alignment": "neutral",
-		"nativeTerrain": [
+	"atlantis" : {
+		"name" : "Atlantis",
+		"description" : "Atlantis was an empire of mage-engineers that sank beneath the sea, yet endured under a crystal dome in the depths. It is ruled by the Hydromancer caste. Tritons and hippocampus riders fill its ranks, and its cities are guarded by armour of orichalcum, a metal that turns magic aside. Now the waters are receding, and Atlantis returns to the shores.",
+		"alignment" : "neutral",
+		"nativeTerrain" : [
 			"sand"
 		],
-		"boat": "boatFortress",
-		"creatureBackground": {
-			"120px": "atlantis/creature-bg-120.png",
-			"130px": "atlantis/creature-bg-130.png"
+		"boat" : "boatFortress",
+		"creatureBackground" : {
+			"120px" : "atlantis/creature-bg-120.png",
+			"130px" : "atlantis/creature-bg-130.png"
 		},
-		"puzzleMap": {
-			"prefix": "atlantis/puzzle/PUZATL",
-			"pieces": [
+		"puzzleMap" : {
+			"prefix" : "atlantis/puzzle/PUZATL",
+			"pieces" : [
 				{
-					"x": 331,
-					"y": 447,
-					"index": 15
+					"x" : 331,
+					"y" : 447,
+					"index" : 15
 				},
 				{
-					"x": 510,
-					"y": 94,
-					"index": 20
+					"x" : 510,
+					"y" : 94,
+					"index" : 20
 				},
 				{
-					"x": 7,
-					"y": 447,
-					"index": 1
+					"x" : 7,
+					"y" : 447,
+					"index" : 1
 				},
 				{
-					"x": 354,
-					"y": 91,
-					"index": 37
+					"x" : 354,
+					"y" : 91,
+					"index" : 37
 				},
 				{
-					"x": 207,
-					"y": 278,
-					"index": 41
+					"x" : 207,
+					"y" : 278,
+					"index" : 41
 				},
 				{
-					"x": 7,
-					"y": 307,
-					"index": 26
+					"x" : 7,
+					"y" : 307,
+					"index" : 26
 				},
 				{
-					"x": 174,
-					"y": 8,
-					"index": 14
+					"x" : 174,
+					"y" : 8,
+					"index" : 14
 				},
 				{
-					"x": 408,
-					"y": 8,
-					"index": 16
+					"x" : 408,
+					"y" : 8,
+					"index" : 16
 				},
 				{
-					"x": 7,
-					"y": 123,
-					"index": 3
+					"x" : 7,
+					"y" : 123,
+					"index" : 3
 				},
 				{
-					"x": 302,
-					"y": 246,
-					"index": 40
+					"x" : 302,
+					"y" : 246,
+					"index" : 40
 				},
 				{
-					"x": 289,
-					"y": 8,
-					"index": 35
+					"x" : 289,
+					"y" : 8,
+					"index" : 35
 				},
 				{
-					"x": 185,
-					"y": 117,
-					"index": 36
+					"x" : 185,
+					"y" : 117,
+					"index" : 36
 				},
 				{
-					"x": 302,
-					"y": 358,
-					"index": 43
+					"x" : 302,
+					"y" : 358,
+					"index" : 43
 				},
 				{
-					"x": 50,
-					"y": 8,
-					"index": 5
+					"x" : 50,
+					"y" : 8,
+					"index" : 5
 				},
 				{
-					"x": 515,
-					"y": 61,
-					"index": 2
+					"x" : 515,
+					"y" : 61,
+					"index" : 2
 				},
 				{
-					"x": 7,
-					"y": 372,
-					"index": 19
+					"x" : 7,
+					"y" : 372,
+					"index" : 19
 				},
 				{
-					"x": 305,
-					"y": 135,
-					"index": 47
+					"x" : 305,
+					"y" : 135,
+					"index" : 47
 				},
 				{
-					"x": 492,
-					"y": 8,
-					"index": 10
+					"x" : 492,
+					"y" : 8,
+					"index" : 10
 				},
 				{
-					"x": 130,
-					"y": 8,
-					"index": 25
+					"x" : 130,
+					"y" : 8,
+					"index" : 25
 				},
 				{
-					"x": 7,
-					"y": 8,
-					"index": 4
+					"x" : 7,
+					"y" : 8,
+					"index" : 4
 				},
 				{
-					"x": 343,
-					"y": 8,
-					"index": 31
+					"x" : 343,
+					"y" : 8,
+					"index" : 31
 				},
 				{
-					"x": 225,
-					"y": 199,
-					"index": 48
+					"x" : 225,
+					"y" : 199,
+					"index" : 48
 				},
 				{
-					"x": 7,
-					"y": 233,
-					"index": 8
+					"x" : 7,
+					"y" : 233,
+					"index" : 8
 				},
 				{
-					"x": 506,
-					"y": 167,
-					"index": 23
+					"x" : 506,
+					"y" : 167,
+					"index" : 23
 				},
 				{
-					"x": 430,
-					"y": 143,
-					"index": 34
+					"x" : 430,
+					"y" : 143,
+					"index" : 34
 				},
 				{
-					"x": 400,
-					"y": 39,
-					"index": 21
+					"x" : 400,
+					"y" : 39,
+					"index" : 21
 				},
 				{
-					"x": 457,
-					"y": 115,
-					"index": 11
+					"x" : 457,
+					"y" : 115,
+					"index" : 11
 				},
 				{
-					"x": 121,
-					"y": 136,
-					"index": 39
+					"x" : 121,
+					"y" : 136,
+					"index" : 39
 				},
 				{
-					"x": 128,
-					"y": 65,
-					"index": 17
+					"x" : 128,
+					"y" : 65,
+					"index" : 17
 				},
 				{
-					"x": 47,
-					"y": 161,
-					"index": 9
+					"x" : 47,
+					"y" : 161,
+					"index" : 9
 				},
 				{
-					"x": 15,
-					"y": 62,
-					"index": 13
+					"x" : 15,
+					"y" : 62,
+					"index" : 13
 				},
 				{
-					"x": 177,
-					"y": 183,
-					"index": 44
+					"x" : 177,
+					"y" : 183,
+					"index" : 44
 				},
 				{
-					"x": 100,
-					"y": 191,
-					"index": 42
+					"x" : 100,
+					"y" : 191,
+					"index" : 42
 				},
 				{
-					"x": 222,
-					"y": 378,
-					"index": 24
+					"x" : 222,
+					"y" : 378,
+					"index" : 24
 				},
 				{
-					"x": 19,
-					"y": 379,
-					"index": 22
+					"x" : 19,
+					"y" : 379,
+					"index" : 22
 				},
 				{
-					"x": 102,
-					"y": 322,
-					"index": 38
+					"x" : 102,
+					"y" : 322,
+					"index" : 38
 				},
 				{
-					"x": 92,
-					"y": 209,
-					"index": 32
+					"x" : 92,
+					"y" : 209,
+					"index" : 32
 				},
 				{
-					"x": 138,
-					"y": 438,
-					"index": 6
+					"x" : 138,
+					"y" : 438,
+					"index" : 6
 				},
 				{
-					"x": 45,
-					"y": 236,
-					"index": 33
+					"x" : 45,
+					"y" : 236,
+					"index" : 33
 				},
 				{
-					"x": 448,
-					"y": 408,
-					"index": 12
+					"x" : 448,
+					"y" : 408,
+					"index" : 12
 				},
 				{
-					"x": 484,
-					"y": 227,
-					"index": 28
+					"x" : 484,
+					"y" : 227,
+					"index" : 28
 				},
 				{
-					"x": 386,
-					"y": 208,
-					"index": 46
+					"x" : 386,
+					"y" : 208,
+					"index" : 46
 				},
 				{
-					"x": 436,
-					"y": 280,
-					"index": 30
+					"x" : 436,
+					"y" : 280,
+					"index" : 30
 				},
 				{
-					"x": 488,
-					"y": 329,
-					"index": 27
+					"x" : 488,
+					"y" : 329,
+					"index" : 27
 				},
 				{
-					"x": 430,
-					"y": 245,
-					"index": 45
+					"x" : 430,
+					"y" : 245,
+					"index" : 45
 				},
 				{
-					"x": 541,
-					"y": 285,
-					"index": 29
+					"x" : 541,
+					"y" : 285,
+					"index" : 29
 				},
 				{
-					"x": 566,
-					"y": 375,
-					"index": 7
+					"x" : 566,
+					"y" : 375,
+					"index" : 7
 				},
 				{
-					"x": 431,
-					"y": 377,
-					"index": 18
+					"x" : 431,
+					"y" : 377,
+					"index" : 18
 				}
 			]
 		},
-		"town": {
-			"mapObject": {
-				"templates": {
-					"village": {
-						"animation": "atlantis/map/village.json"
+		"town" : {
+			"mapObject" : {
+				"templates" : {
+					"village" : {
+						"animation" : "atlantis/map/village.json"
 					},
-					"fort": {
-						"animation": "atlantis/map/fort.json"
+					"fort" : {
+						"animation" : "atlantis/map/fort.json"
 					},
-					"capitol": {
-						"animation": "atlantis/map/capitol.json"
+					"capitol" : {
+						"animation" : "atlantis/map/capitol.json"
 					}
 				}
 			},
-			"icons": {
-				"village": {
-					"normal": {
-						"small": "atlantis/town/icons/village-small.png",
-						"large": "atlantis/town/icons/village-large.png"
+			"icons" : {
+				"village" : {
+					"normal" : {
+						"small" : "atlantis/town/icons/village-small.png",
+						"large" : "atlantis/town/icons/village-large.png"
 					},
-					"built": {
-						"small": "atlantis/town/icons/village-built-small.png",
-						"large": "atlantis/town/icons/village-built-large.png"
+					"built" : {
+						"small" : "atlantis/town/icons/village-built-small.png",
+						"large" : "atlantis/town/icons/village-built-large.png"
 					}
 				},
-				"fort": {
-					"normal": {
-						"small": "atlantis/town/icons/fort-small.png",
-						"large": "atlantis/town/icons/fort-large.png"
+				"fort" : {
+					"normal" : {
+						"small" : "atlantis/town/icons/fort-small.png",
+						"large" : "atlantis/town/icons/fort-large.png"
 					},
-					"built": {
-						"small": "atlantis/town/icons/fort-built-small.png",
-						"large": "atlantis/town/icons/fort-built-large.png"
+					"built" : {
+						"small" : "atlantis/town/icons/fort-built-small.png",
+						"large" : "atlantis/town/icons/fort-built-large.png"
 					}
 				}
 			},
-			"musicTheme": [
+			"musicTheme" : [
 				"atlantis/town-theme"
 			],
-			"names": [
+			"names" : [
 				"Thalassa",
 				"Korallion",
 				"Nerea",
@@ -313,17 +313,17 @@
 				"Abyssa",
 				"Velantis"
 			],
-			"townBackground": "atlantis/town/background.png",
-			"guildWindow": [
+			"townBackground" : "atlantis/town/background.png",
+			"guildWindow" : [
 				"atlantis/town/guild-window.png"
 			],
-			"guildBackground": [
+			"guildBackground" : [
 				"TPMAGE.bmp"
 			],
-			"tavernVideo": "TAVERN.BIK",
-			"buildingsIcons": "atlantis/town/hall-icons.json",
-			"hallBackground": "atlantis/town/hall-background.png",
-			"hallSlots": [
+			"tavernVideo" : "TAVERN.BIK",
+			"buildingsIcons" : "atlantis/town/hall-icons.json",
+			"hallBackground" : "atlantis/town/hall-background.png",
+			"hallSlots" : [
 				[
 					[
 						"villageHall",
@@ -409,7 +409,7 @@
 					]
 				]
 			],
-			"creatures": [
+			"creatures" : [
 				[
 					"triton",
 					"tritonLegionary"
@@ -439,833 +439,833 @@
 					"ancientLeviathan"
 				]
 			],
-			"horde": [
+			"horde" : [
 				0,
 				2
 			],
-			"primaryResource": "crystal",
-			"mageGuild": 5,
-			"guildSpells": {
-				"summonBoat": 8,
-				"scuttleBoat": 8,
-				"visions": 2,
-				"viewEarth": 3,
-				"disguise": 2,
-				"viewAir": 3,
-				"fly": 10,
-				"waterWalk": 16,
-				"dimensionDoor": 11,
-				"townPortal": 8,
-				"quicksand": 5,
-				"landMine": 4,
-				"forceField": 6,
-				"fireWall": 3,
-				"earthquake": 10,
-				"magicArrow": 30,
-				"iceBolt": 44,
-				"lightningBolt": 24,
-				"implosion": 10,
-				"chainLightning": 8,
-				"frostRing": 22,
-				"fireball": 7,
-				"inferno": 2,
-				"meteorShower": 8,
-				"deathRipple": 6,
-				"destroyUndead": 5,
-				"armageddon": 1,
-				"shield": 6,
-				"airShield": 5,
-				"fireShield": 2,
-				"protectAir": 2,
-				"protectFire": 2,
-				"protectWater": 6,
-				"protectEarth": 3,
-				"antiMagic": 9,
-				"dispel": 20,
-				"magicMirror": 6,
-				"cure": 12,
-				"resurrection": 7,
-				"animateDead": 2,
-				"sacrifice": 3,
-				"bless": 8,
-				"curse": 1,
-				"bloodlust": 2,
-				"precision": 5,
-				"weakness": 8,
-				"stoneSkin": 7,
-				"disruptingRay": 6,
-				"prayer": 6,
-				"mirth": 9,
-				"sorrow": 4,
-				"fortune": 4,
-				"misfortune": 2,
-				"haste": 7,
-				"slow": 7,
-				"slayer": 2,
-				"frenzy": 2,
-				"counterstrike": 4,
-				"berserk": 2,
-				"hypnotize": 6,
-				"forgetfulness": 11,
-				"blind": 3,
-				"teleport": 16,
-				"removeObstacle": 8,
-				"clone": 10,
-				"fireElemental": 2,
-				"earthElemental": 10,
-				"waterElemental": 12,
-				"airElemental": 5
+			"primaryResource" : "crystal",
+			"mageGuild" : 5,
+			"guildSpells" : {
+				"summonBoat" : 8,
+				"scuttleBoat" : 8,
+				"visions" : 2,
+				"viewEarth" : 3,
+				"disguise" : 2,
+				"viewAir" : 3,
+				"fly" : 10,
+				"waterWalk" : 16,
+				"dimensionDoor" : 11,
+				"townPortal" : 8,
+				"quicksand" : 5,
+				"landMine" : 4,
+				"forceField" : 6,
+				"fireWall" : 3,
+				"earthquake" : 10,
+				"magicArrow" : 30,
+				"iceBolt" : 44,
+				"lightningBolt" : 24,
+				"implosion" : 10,
+				"chainLightning" : 8,
+				"frostRing" : 22,
+				"fireball" : 7,
+				"inferno" : 2,
+				"meteorShower" : 8,
+				"deathRipple" : 6,
+				"destroyUndead" : 5,
+				"armageddon" : 1,
+				"shield" : 6,
+				"airShield" : 5,
+				"fireShield" : 2,
+				"protectAir" : 2,
+				"protectFire" : 2,
+				"protectWater" : 6,
+				"protectEarth" : 3,
+				"antiMagic" : 9,
+				"dispel" : 20,
+				"magicMirror" : 6,
+				"cure" : 12,
+				"resurrection" : 7,
+				"animateDead" : 2,
+				"sacrifice" : 3,
+				"bless" : 8,
+				"curse" : 1,
+				"bloodlust" : 2,
+				"precision" : 5,
+				"weakness" : 8,
+				"stoneSkin" : 7,
+				"disruptingRay" : 6,
+				"prayer" : 6,
+				"mirth" : 9,
+				"sorrow" : 4,
+				"fortune" : 4,
+				"misfortune" : 2,
+				"haste" : 7,
+				"slow" : 7,
+				"slayer" : 2,
+				"frenzy" : 2,
+				"counterstrike" : 4,
+				"berserk" : 2,
+				"hypnotize" : 6,
+				"forgetfulness" : 11,
+				"blind" : 3,
+				"teleport" : 16,
+				"removeObstacle" : 8,
+				"clone" : 10,
+				"fireElemental" : 2,
+				"earthElemental" : 10,
+				"waterElemental" : 12,
+				"airElemental" : 5
 			},
-			"guildSpellPositions": [
+			"guildSpellPositions" : [
 				[
 					{
-						"x": 222,
-						"y": 445
+						"x" : 222,
+						"y" : 445
 					},
 					{
-						"x": 312,
-						"y": 445
+						"x" : 312,
+						"y" : 445
 					},
 					{
-						"x": 402,
-						"y": 445
+						"x" : 402,
+						"y" : 445
 					},
 					{
-						"x": 520,
-						"y": 445
+						"x" : 520,
+						"y" : 445
 					},
 					{
-						"x": 610,
-						"y": 445
+						"x" : 610,
+						"y" : 445
 					},
 					{
-						"x": 700,
-						"y": 445
+						"x" : 700,
+						"y" : 445
 					}
 				],
 				[
 					{
-						"x": 48,
-						"y": 53
+						"x" : 48,
+						"y" : 53
 					},
 					{
-						"x": 48,
-						"y": 147
+						"x" : 48,
+						"y" : 147
 					},
 					{
-						"x": 48,
-						"y": 241
+						"x" : 48,
+						"y" : 241
 					},
 					{
-						"x": 48,
-						"y": 335
+						"x" : 48,
+						"y" : 335
 					},
 					{
-						"x": 48,
-						"y": 429
+						"x" : 48,
+						"y" : 429
 					}
 				],
 				[
 					{
-						"x": 570,
-						"y": 82
+						"x" : 570,
+						"y" : 82
 					},
 					{
-						"x": 672,
-						"y": 82
+						"x" : 672,
+						"y" : 82
 					},
 					{
-						"x": 570,
-						"y": 157
+						"x" : 570,
+						"y" : 157
 					},
 					{
-						"x": 672,
-						"y": 157
+						"x" : 672,
+						"y" : 157
 					}
 				],
 				[
 					{
-						"x": 183,
-						"y": 42
+						"x" : 183,
+						"y" : 42
 					},
 					{
-						"x": 183,
-						"y": 148
+						"x" : 183,
+						"y" : 148
 					},
 					{
-						"x": 183,
-						"y": 253
+						"x" : 183,
+						"y" : 253
 					}
 				],
 				[
 					{
-						"x": 491,
-						"y": 325
+						"x" : 491,
+						"y" : 325
 					},
 					{
-						"x": 591,
-						"y": 325
+						"x" : 591,
+						"y" : 325
 					}
 				]
 			],
-			"guildWindowPosition": {
-				"x": 332,
-				"y": 76
+			"guildWindowPosition" : {
+				"x" : 332,
+				"y" : 76
 			},
-			"moatAbility": "castleMoat",
-			"defaultTavern": 5,
-			"structures": {
-				"mermaid": {
-					"animation": "atlantis/town/buildings/mermaid.json",
-					"x": 729,
-					"y": 182,
-					"z": -1
+			"moatAbility" : "castleMoat",
+			"defaultTavern" : 5,
+			"structures" : {
+				"mermaid" : {
+					"animation" : "atlantis/town/buildings/mermaid.json",
+					"x" : 729,
+					"y" : 182,
+					"z" : -1
 				},
-				"waterfall": {
-					"animation": "atlantis/town/buildings/waterfall.json",
-					"x": 378,
-					"y": 119,
-					"z": -1
+				"waterfall" : {
+					"animation" : "atlantis/town/buildings/waterfall.json",
+					"x" : 378,
+					"y" : 119,
+					"z" : -1
 				},
-				"villageHall": {
-					"animation": "atlantis/town/buildings/villageHall.json",
-					"border": "atlantis/town/buildings/villageHall-border.png",
-					"area": "atlantis/town/buildings/villageHall-area.png",
-					"x": 477,
-					"y": 131,
-					"z": 3
+				"villageHall" : {
+					"animation" : "atlantis/town/buildings/villageHall.json",
+					"border" : "atlantis/town/buildings/villageHall-border.png",
+					"area" : "atlantis/town/buildings/villageHall-area.png",
+					"x" : 477,
+					"y" : 131,
+					"z" : 3
 				},
-				"townHall": {
-					"animation": "atlantis/town/buildings/townHall.json",
-					"border": "atlantis/town/buildings/townHall-border.png",
-					"area": "atlantis/town/buildings/townHall-area.png",
-					"x": 450,
-					"y": 109,
-					"z": 3
+				"townHall" : {
+					"animation" : "atlantis/town/buildings/townHall.json",
+					"border" : "atlantis/town/buildings/townHall-border.png",
+					"area" : "atlantis/town/buildings/townHall-area.png",
+					"x" : 450,
+					"y" : 109,
+					"z" : 3
 				},
-				"cityHall": {
-					"animation": "atlantis/town/buildings/cityHall.json",
-					"border": "atlantis/town/buildings/cityHall-border.png",
-					"area": "atlantis/town/buildings/cityHall-area.png",
-					"x": 460,
-					"y": 110,
-					"z": 3
+				"cityHall" : {
+					"animation" : "atlantis/town/buildings/cityHall.json",
+					"border" : "atlantis/town/buildings/cityHall-border.png",
+					"area" : "atlantis/town/buildings/cityHall-area.png",
+					"x" : 460,
+					"y" : 110,
+					"z" : 3
 				},
-				"capitol": {
-					"animation": "atlantis/town/buildings/capitol.json",
-					"border": "atlantis/town/buildings/capitol-border.png",
-					"area": "atlantis/town/buildings/capitol-area.png",
-					"x": 442,
-					"y": 103,
-					"z": 3
+				"capitol" : {
+					"animation" : "atlantis/town/buildings/capitol.json",
+					"border" : "atlantis/town/buildings/capitol-border.png",
+					"area" : "atlantis/town/buildings/capitol-area.png",
+					"x" : 442,
+					"y" : 103,
+					"z" : 3
 				},
-				"fort": {
-					"animation": "atlantis/town/buildings/fort.json",
-					"border": "atlantis/town/buildings/fort-border.png",
-					"area": "atlantis/town/buildings/fort-area.png",
-					"x": 301,
-					"y": 44,
-					"z": 0
+				"fort" : {
+					"animation" : "atlantis/town/buildings/fort.json",
+					"border" : "atlantis/town/buildings/fort-border.png",
+					"area" : "atlantis/town/buildings/fort-area.png",
+					"x" : 301,
+					"y" : 44,
+					"z" : 0
 				},
-				"citadel": {
-					"animation": "atlantis/town/buildings/citadel.json",
-					"border": "atlantis/town/buildings/citadel-border.png",
-					"area": "atlantis/town/buildings/citadel-area.png",
-					"x": 302,
-					"y": 47,
-					"z": 0
+				"citadel" : {
+					"animation" : "atlantis/town/buildings/citadel.json",
+					"border" : "atlantis/town/buildings/citadel-border.png",
+					"area" : "atlantis/town/buildings/citadel-area.png",
+					"x" : 302,
+					"y" : 47,
+					"z" : 0
 				},
-				"castle": {
-					"animation": "atlantis/town/buildings/castle.json",
-					"border": "atlantis/town/buildings/castle-border.png",
-					"area": "atlantis/town/buildings/castle-area.png",
-					"x": 301,
-					"y": 25,
-					"z": 0
+				"castle" : {
+					"animation" : "atlantis/town/buildings/castle.json",
+					"border" : "atlantis/town/buildings/castle-border.png",
+					"area" : "atlantis/town/buildings/castle-area.png",
+					"x" : 301,
+					"y" : 25,
+					"z" : 0
 				},
-				"tavern": {
-					"animation": "atlantis/town/buildings/tavern.json",
-					"border": "atlantis/town/buildings/tavern-border.png",
-					"area": "atlantis/town/buildings/tavern-area.png",
-					"x": 457,
-					"y": 203,
-					"z": 11
+				"tavern" : {
+					"animation" : "atlantis/town/buildings/tavern.json",
+					"border" : "atlantis/town/buildings/tavern-border.png",
+					"area" : "atlantis/town/buildings/tavern-area.png",
+					"x" : 457,
+					"y" : 203,
+					"z" : 11
 				},
-				"blacksmith": {
-					"animation": "atlantis/town/buildings/blacksmith.json",
-					"border": "atlantis/town/buildings/blacksmith-border.png",
-					"area": "atlantis/town/buildings/blacksmith-area.png",
-					"x": 323,
-					"y": 146,
-					"z": 6
+				"blacksmith" : {
+					"animation" : "atlantis/town/buildings/blacksmith.json",
+					"border" : "atlantis/town/buildings/blacksmith-border.png",
+					"area" : "atlantis/town/buildings/blacksmith-area.png",
+					"x" : 323,
+					"y" : 146,
+					"z" : 6
 				},
-				"marketplace": {
-					"animation": "atlantis/town/buildings/marketplace.json",
-					"border": "atlantis/town/buildings/marketplace-border.png",
-					"area": "atlantis/town/buildings/marketplace-area.png",
-					"x": 295,
-					"y": 247,
-					"z": 12
+				"marketplace" : {
+					"animation" : "atlantis/town/buildings/marketplace.json",
+					"border" : "atlantis/town/buildings/marketplace-border.png",
+					"area" : "atlantis/town/buildings/marketplace-area.png",
+					"x" : 295,
+					"y" : 247,
+					"z" : 12
 				},
-				"resourceSilo": {
-					"animation": "atlantis/town/buildings/resourceSilo.json",
-					"border": "atlantis/town/buildings/resourceSilo-border.png",
-					"area": "atlantis/town/buildings/resourceSilo-area.png",
-					"x": 638,
-					"y": 209,
-					"z": 14
+				"resourceSilo" : {
+					"animation" : "atlantis/town/buildings/resourceSilo.json",
+					"border" : "atlantis/town/buildings/resourceSilo-border.png",
+					"area" : "atlantis/town/buildings/resourceSilo-area.png",
+					"x" : 638,
+					"y" : 209,
+					"z" : 14
 				},
-				"shipyard": {
-					"animation": "atlantis/town/buildings/shipyard.json",
-					"border": "atlantis/town/buildings/shipyard-border.png",
-					"area": "atlantis/town/buildings/shipyard-area.png",
-					"x": 111,
-					"y": 253,
-					"z": 16
+				"shipyard" : {
+					"animation" : "atlantis/town/buildings/shipyard.json",
+					"border" : "atlantis/town/buildings/shipyard-border.png",
+					"area" : "atlantis/town/buildings/shipyard-area.png",
+					"x" : 111,
+					"y" : 253,
+					"z" : 16
 				},
-				"ship": {
-					"animation": "atlantis/town/buildings/ship.json",
-					"border": "atlantis/town/buildings/ship-border.png",
-					"area": "atlantis/town/buildings/ship-area.png",
-					"x": 111,
-					"y": 244,
-					"z": 16,
-					"hidden": true
+				"ship" : {
+					"animation" : "atlantis/town/buildings/ship.json",
+					"border" : "atlantis/town/buildings/ship-border.png",
+					"area" : "atlantis/town/buildings/ship-area.png",
+					"x" : 111,
+					"y" : 244,
+					"z" : 16,
+					"hidden" : true
 				},
-				"special1": {
-					"animation": "atlantis/town/buildings/special1.json",
-					"border": "atlantis/town/buildings/special1-border.png",
-					"area": "atlantis/town/buildings/special1-area.png",
-					"x": 124,
-					"y": 131,
-					"z": 4
+				"special1" : {
+					"animation" : "atlantis/town/buildings/special1.json",
+					"border" : "atlantis/town/buildings/special1-border.png",
+					"area" : "atlantis/town/buildings/special1-area.png",
+					"x" : 124,
+					"y" : 131,
+					"z" : 4
 				},
-				"special2": {
-					"animation": "atlantis/town/buildings/special2.json",
-					"border": "atlantis/town/buildings/special2-border.png",
-					"area": "atlantis/town/buildings/special2-area.png",
-					"x": 481,
-					"y": 282,
-					"z": 17
+				"special2" : {
+					"animation" : "atlantis/town/buildings/special2.json",
+					"border" : "atlantis/town/buildings/special2-border.png",
+					"area" : "atlantis/town/buildings/special2-area.png",
+					"x" : 481,
+					"y" : 282,
+					"z" : 17
 				},
-				"special3": {
-					"animation": "atlantis/town/buildings/special3.json",
-					"border": "atlantis/town/buildings/special3-border.png",
-					"area": "atlantis/town/buildings/special3-area.png",
-					"x": 660,
-					"y": 200,
-					"z": 18
+				"special3" : {
+					"animation" : "atlantis/town/buildings/special3.json",
+					"border" : "atlantis/town/buildings/special3-border.png",
+					"area" : "atlantis/town/buildings/special3-area.png",
+					"x" : 660,
+					"y" : 200,
+					"z" : 18
 				},
-				"grail": {
-					"animation": "atlantis/town/buildings/grail.json",
-					"border": "atlantis/town/buildings/grail-border.png",
-					"area": "atlantis/town/buildings/grail-area.png",
-					"x": 385,
-					"y": 102,
-					"z": 8
+				"grail" : {
+					"animation" : "atlantis/town/buildings/grail.json",
+					"border" : "atlantis/town/buildings/grail-border.png",
+					"area" : "atlantis/town/buildings/grail-area.png",
+					"x" : 385,
+					"y" : 102,
+					"z" : 8
 				},
-				"mageGuild1": {
-					"animation": "atlantis/town/buildings/mageGuild1.json",
-					"border": "atlantis/town/buildings/mageGuild1-border.png",
-					"area": "atlantis/town/buildings/mageGuild1-area.png",
-					"x": 197,
-					"y": 82,
-					"z": 1
+				"mageGuild1" : {
+					"animation" : "atlantis/town/buildings/mageGuild1.json",
+					"border" : "atlantis/town/buildings/mageGuild1-border.png",
+					"area" : "atlantis/town/buildings/mageGuild1-area.png",
+					"x" : 197,
+					"y" : 82,
+					"z" : 1
 				},
-				"mageGuild2": {
-					"animation": "atlantis/town/buildings/mageGuild2.json",
-					"border": "atlantis/town/buildings/mageGuild2-border.png",
-					"area": "atlantis/town/buildings/mageGuild2-area.png",
-					"x": 197,
-					"y": 62,
-					"z": 1
+				"mageGuild2" : {
+					"animation" : "atlantis/town/buildings/mageGuild2.json",
+					"border" : "atlantis/town/buildings/mageGuild2-border.png",
+					"area" : "atlantis/town/buildings/mageGuild2-area.png",
+					"x" : 197,
+					"y" : 62,
+					"z" : 1
 				},
-				"mageGuild3": {
-					"animation": "atlantis/town/buildings/mageGuild3.json",
-					"border": "atlantis/town/buildings/mageGuild3-border.png",
-					"area": "atlantis/town/buildings/mageGuild3-area.png",
-					"x": 197,
-					"y": 43,
-					"z": 1
+				"mageGuild3" : {
+					"animation" : "atlantis/town/buildings/mageGuild3.json",
+					"border" : "atlantis/town/buildings/mageGuild3-border.png",
+					"area" : "atlantis/town/buildings/mageGuild3-area.png",
+					"x" : 197,
+					"y" : 43,
+					"z" : 1
 				},
-				"mageGuild4": {
-					"animation": "atlantis/town/buildings/mageGuild4.json",
-					"border": "atlantis/town/buildings/mageGuild4-border.png",
-					"area": "atlantis/town/buildings/mageGuild4-area.png",
-					"x": 197,
-					"y": 29,
-					"z": 1
+				"mageGuild4" : {
+					"animation" : "atlantis/town/buildings/mageGuild4.json",
+					"border" : "atlantis/town/buildings/mageGuild4-border.png",
+					"area" : "atlantis/town/buildings/mageGuild4-area.png",
+					"x" : 197,
+					"y" : 29,
+					"z" : 1
 				},
-				"mageGuild5": {
-					"animation": "atlantis/town/buildings/mageGuild5.json",
-					"border": "atlantis/town/buildings/mageGuild5-border.png",
-					"area": "atlantis/town/buildings/mageGuild5-area.png",
-					"x": 197,
-					"y": 29,
-					"z": 1
+				"mageGuild5" : {
+					"animation" : "atlantis/town/buildings/mageGuild5.json",
+					"border" : "atlantis/town/buildings/mageGuild5-border.png",
+					"area" : "atlantis/town/buildings/mageGuild5-area.png",
+					"x" : 197,
+					"y" : 29,
+					"z" : 1
 				},
-				"dwellingLvl1": {
-					"animation": "atlantis/town/buildings/dwellingLvl1.json",
-					"border": "atlantis/town/buildings/dwellingLvl1-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl1-area.png",
-					"x": 245,
-					"y": 215,
-					"z": 10
+				"dwellingLvl1" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl1.json",
+					"border" : "atlantis/town/buildings/dwellingLvl1-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl1-area.png",
+					"x" : 245,
+					"y" : 215,
+					"z" : 10
 				},
-				"dwellingUpLvl1": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl1.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl1-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl1-area.png",
-					"x": 234,
-					"y": 210,
-					"z": 10
+				"dwellingUpLvl1" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl1.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl1-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl1-area.png",
+					"x" : 234,
+					"y" : 210,
+					"z" : 10
 				},
-				"dwellingLvl2": {
-					"animation": "atlantis/town/buildings/dwellingLvl2.json",
-					"border": "atlantis/town/buildings/dwellingLvl2-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl2-area.png",
-					"x": 543,
-					"y": 230,
-					"z": 13
+				"dwellingLvl2" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl2.json",
+					"border" : "atlantis/town/buildings/dwellingLvl2-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl2-area.png",
+					"x" : 543,
+					"y" : 230,
+					"z" : 13
 				},
-				"dwellingUpLvl2": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl2.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl2-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl2-area.png",
-					"x": 542,
-					"y": 233,
-					"z": 13
+				"dwellingUpLvl2" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl2.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl2-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl2-area.png",
+					"x" : 542,
+					"y" : 233,
+					"z" : 13
 				},
-				"dwellingLvl3": {
-					"animation": "atlantis/town/buildings/dwellingLvl3.json",
-					"border": "atlantis/town/buildings/dwellingLvl3-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl3-area.png",
-					"x": 565,
-					"y": 191,
-					"z": 7
+				"dwellingLvl3" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl3.json",
+					"border" : "atlantis/town/buildings/dwellingLvl3-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl3-area.png",
+					"x" : 565,
+					"y" : 191,
+					"z" : 7
 				},
-				"dwellingUpLvl3": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl3.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl3-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl3-area.png",
-					"x": 563,
-					"y": 174,
-					"z": 7
+				"dwellingUpLvl3" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl3.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl3-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl3-area.png",
+					"x" : 563,
+					"y" : 174,
+					"z" : 7
 				},
-				"dwellingLvl4": {
-					"animation": "atlantis/town/buildings/dwellingLvl4.json",
-					"border": "atlantis/town/buildings/dwellingLvl4-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl4-area.png",
-					"x": 253,
-					"y": 158,
-					"z": 5
+				"dwellingLvl4" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl4.json",
+					"border" : "atlantis/town/buildings/dwellingLvl4-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl4-area.png",
+					"x" : 253,
+					"y" : 158,
+					"z" : 5
 				},
-				"dwellingUpLvl4": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl4.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl4-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl4-area.png",
-					"x": 227,
-					"y": 145,
-					"z": 5
+				"dwellingUpLvl4" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl4.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl4-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl4-area.png",
+					"x" : 227,
+					"y" : 145,
+					"z" : 5
 				},
-				"dwellingLvl5": {
-					"animation": "atlantis/town/buildings/dwellingLvl5.json",
-					"border": "atlantis/town/buildings/dwellingLvl5-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl5-area.png",
-					"x": 530,
-					"y": 98,
-					"z": 2
+				"dwellingLvl5" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl5.json",
+					"border" : "atlantis/town/buildings/dwellingLvl5-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl5-area.png",
+					"x" : 530,
+					"y" : 98,
+					"z" : 2
 				},
-				"dwellingUpLvl5": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl5.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl5-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl5-area.png",
-					"x": 532,
-					"y": 82,
-					"z": 2
+				"dwellingUpLvl5" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl5.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl5-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl5-area.png",
+					"x" : 532,
+					"y" : 82,
+					"z" : 2
 				},
-				"dwellingLvl6": {
-					"animation": "atlantis/town/buildings/dwellingLvl6.json",
-					"border": "atlantis/town/buildings/dwellingLvl6-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl6-area.png",
-					"x": 25,
-					"y": 289,
-					"z": 15
+				"dwellingLvl6" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl6.json",
+					"border" : "atlantis/town/buildings/dwellingLvl6-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl6-area.png",
+					"x" : 25,
+					"y" : 289,
+					"z" : 15
 				},
-				"dwellingUpLvl6": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl6.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl6-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl6-area.png",
-					"x": 25,
-					"y": 289,
-					"z": 15
+				"dwellingUpLvl6" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl6.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl6-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl6-area.png",
+					"x" : 25,
+					"y" : 289,
+					"z" : 15
 				},
-				"dwellingLvl7": {
-					"animation": "atlantis/town/buildings/dwellingLvl7.json",
-					"border": "atlantis/town/buildings/dwellingLvl7-border.png",
-					"area": "atlantis/town/buildings/dwellingLvl7-area.png",
-					"x": 384,
-					"y": 219,
-					"z": 9
+				"dwellingLvl7" : {
+					"animation" : "atlantis/town/buildings/dwellingLvl7.json",
+					"border" : "atlantis/town/buildings/dwellingLvl7-border.png",
+					"area" : "atlantis/town/buildings/dwellingLvl7-area.png",
+					"x" : 384,
+					"y" : 219,
+					"z" : 9
 				},
-				"dwellingUpLvl7": {
-					"animation": "atlantis/town/buildings/dwellingUpLvl7.json",
-					"border": "atlantis/town/buildings/dwellingUpLvl7-border.png",
-					"area": "atlantis/town/buildings/dwellingUpLvl7-area.png",
-					"x": 392,
-					"y": 199,
-					"z": 9
+				"dwellingUpLvl7" : {
+					"animation" : "atlantis/town/buildings/dwellingUpLvl7.json",
+					"border" : "atlantis/town/buildings/dwellingUpLvl7-border.png",
+					"area" : "atlantis/town/buildings/dwellingUpLvl7-area.png",
+					"x" : 392,
+					"y" : 199,
+					"z" : 9
 				},
-				"horde1": {
-					"animation": "atlantis/town/buildings/horde1.json",
-					"border": "atlantis/town/buildings/horde1-border.png",
-					"area": "atlantis/town/buildings/horde1-area.png",
-					"x": 140,
-					"y": 215,
-					"z": 10,
-					"hidden": true
+				"horde1" : {
+					"animation" : "atlantis/town/buildings/horde1.json",
+					"border" : "atlantis/town/buildings/horde1-border.png",
+					"area" : "atlantis/town/buildings/horde1-area.png",
+					"x" : 140,
+					"y" : 215,
+					"z" : 10,
+					"hidden" : true
 				},
-				"horde1Upgr": {
-					"animation": "atlantis/town/buildings/horde1Upgr.json",
-					"border": "atlantis/town/buildings/horde1Upgr-border.png",
-					"area": "atlantis/town/buildings/horde1Upgr-area.png",
-					"x": 140,
-					"y": 210,
-					"z": 10,
-					"hidden": true,
-					"builds": "horde1"
+				"horde1Upgr" : {
+					"animation" : "atlantis/town/buildings/horde1Upgr.json",
+					"border" : "atlantis/town/buildings/horde1Upgr-border.png",
+					"area" : "atlantis/town/buildings/horde1Upgr-area.png",
+					"x" : 140,
+					"y" : 210,
+					"z" : 10,
+					"hidden" : true,
+					"builds" : "horde1"
 				},
-				"horde2": {
-					"animation": "atlantis/town/buildings/horde2.json",
-					"border": "atlantis/town/buildings/horde2-border.png",
-					"area": "atlantis/town/buildings/horde2-area.png",
-					"x": 565,
-					"y": 161,
-					"z": 7,
-					"hidden": true
+				"horde2" : {
+					"animation" : "atlantis/town/buildings/horde2.json",
+					"border" : "atlantis/town/buildings/horde2-border.png",
+					"area" : "atlantis/town/buildings/horde2-area.png",
+					"x" : 565,
+					"y" : 161,
+					"z" : 7,
+					"hidden" : true
 				},
-				"horde2Upgr": {
-					"animation": "atlantis/town/buildings/horde2Upgr.json",
-					"border": "atlantis/town/buildings/horde2Upgr-border.png",
-					"area": "atlantis/town/buildings/horde2Upgr-area.png",
-					"x": 563,
-					"y": 161,
-					"z": 7,
-					"hidden": true,
-					"builds": "horde2"
+				"horde2Upgr" : {
+					"animation" : "atlantis/town/buildings/horde2Upgr.json",
+					"border" : "atlantis/town/buildings/horde2Upgr-border.png",
+					"area" : "atlantis/town/buildings/horde2Upgr-area.png",
+					"x" : 563,
+					"y" : 161,
+					"z" : 7,
+					"hidden" : true,
+					"builds" : "horde2"
 				}
 			},
-			"buildings": {
-				"villageHall": {
-					"name": "Village Hall",
-					"description": "The council of the first settlers. Provides 500 gold per day.",
-					"cost": {
-						"gold": 1
+			"buildings" : {
+				"villageHall" : {
+					"name" : "Village Hall",
+					"description" : "The council of the first settlers. Provides 500 gold per day.",
+					"cost" : {
+						"gold" : 1
 					}
 				},
-				"townHall": {
-					"name": "Town Hall",
-					"description": "Seat of the tide magistrates. Provides 1000 gold per day.",
-					"cost": {
-						"gold": 2500
+				"townHall" : {
+					"name" : "Town Hall",
+					"description" : "Seat of the tide magistrates. Provides 1000 gold per day.",
+					"cost" : {
+						"gold" : 2500
 					}
 				},
-				"cityHall": {
-					"name": "City Hall",
-					"description": "The great assembly beneath the dome. Provides 2000 gold per day.",
-					"cost": {
-						"gold": 5000
+				"cityHall" : {
+					"name" : "City Hall",
+					"description" : "The great assembly beneath the dome. Provides 2000 gold per day.",
+					"cost" : {
+						"gold" : 5000
 					}
 				},
-				"capitol": {
-					"name": "Capitol",
-					"description": "Crystal palace of the Hydromancer caste. Provides 4000 gold per day.",
-					"cost": {
-						"gold": 10000
+				"capitol" : {
+					"name" : "Capitol",
+					"description" : "Crystal palace of the Hydromancer caste. Provides 4000 gold per day.",
+					"cost" : {
+						"gold" : 10000
 					}
 				},
-				"fort": {
-					"name": "Fort",
-					"description": "Coral walls rise around the town. Required for the first dwellings.",
-					"cost": {
-						"gold": 5000,
-						"wood": 20,
-						"ore": 20
+				"fort" : {
+					"name" : "Fort",
+					"description" : "Coral walls rise around the town. Required for the first dwellings.",
+					"cost" : {
+						"gold" : 5000,
+						"wood" : 20,
+						"ore" : 20
 					}
 				},
-				"citadel": {
-					"name": "Citadel",
-					"description": "Adds a central keep and a moat to the town defenses, and increases creature growth by 50%.",
-					"cost": {
-						"gold": 2500,
-						"ore": 5
+				"citadel" : {
+					"name" : "Citadel",
+					"description" : "Adds a central keep and a moat to the town defenses, and increases creature growth by 50%.",
+					"cost" : {
+						"gold" : 2500,
+						"ore" : 5
 					}
 				},
-				"castle": {
-					"name": "Castle",
-					"description": "Adds two towers to the town defenses and doubles creature growth.",
-					"cost": {
-						"gold": 5000,
-						"wood": 10,
-						"ore": 10
+				"castle" : {
+					"name" : "Castle",
+					"description" : "Adds two towers to the town defenses and doubles creature growth.",
+					"cost" : {
+						"gold" : 5000,
+						"wood" : 10,
+						"ore" : 10
 					}
 				},
-				"tavern": {
-					"name": "Tavern",
-					"description": "Sailors gather here to trade rumours. Heroes can be hired and defenders gain +1 morale during a siege.",
-					"cost": {
-						"gold": 500,
-						"wood": 5
+				"tavern" : {
+					"name" : "Tavern",
+					"description" : "Sailors gather here to trade rumours. Heroes can be hired and defenders gain +1 morale during a siege.",
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5
 					}
 				},
-				"blacksmith": {
-					"name": "Blacksmith",
-					"description": "Orichalcum smiths build ballistas for the armies of Atlantis.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"blacksmith" : {
+					"name" : "Blacksmith",
+					"description" : "Orichalcum smiths build ballistas for the armies of Atlantis.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					},
-					"warMachine": "ballista"
+					"warMachine" : "ballista"
 				},
-				"marketplace": {
-					"name": "Marketplace",
-					"description": "Merchants from the coast trade resources here.",
-					"cost": {
-						"gold": 500,
-						"wood": 5
+				"marketplace" : {
+					"name" : "Marketplace",
+					"description" : "Merchants from the coast trade resources here.",
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5
 					}
 				},
-				"resourceSilo": {
-					"name": "Resource Silo",
-					"description": "Crystal vaults beneath the town. Provides 1 crystal per day.",
-					"cost": {
-						"gold": 5000,
-						"ore": 5
+				"resourceSilo" : {
+					"name" : "Resource Silo",
+					"description" : "Crystal vaults beneath the town. Provides 1 crystal per day.",
+					"cost" : {
+						"gold" : 5000,
+						"ore" : 5
 					},
-					"produce": {
-						"crystal": 1
+					"produce" : {
+						"crystal" : 1
 					}
 				},
-				"mageGuild1": {
-					"name": "Mage Guild, Level 1",
-					"description": "Teaches spells of the first circle to visiting heroes who own a spell book.",
-					"cost": {
-						"gold": 2000,
-						"wood": 5,
-						"ore": 5
+				"mageGuild1" : {
+					"name" : "Mage Guild, Level 1",
+					"description" : "Teaches spells of the first circle to visiting heroes who own a spell book.",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 5,
+						"ore" : 5
 					}
 				},
-				"mageGuild2": {
-					"name": "Mage Guild, Level 2",
-					"description": "Teaches spells of the second circle to visiting heroes who own a spell book.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 4,
-						"sulfur": 4,
-						"crystal": 4,
-						"gems": 4
+				"mageGuild2" : {
+					"name" : "Mage Guild, Level 2",
+					"description" : "Teaches spells of the second circle to visiting heroes who own a spell book.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 4,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4
 					}
 				},
-				"mageGuild3": {
-					"name": "Mage Guild, Level 3",
-					"description": "Teaches spells of the third circle to visiting heroes who own a spell book.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 6,
-						"sulfur": 6,
-						"crystal": 6,
-						"gems": 6
+				"mageGuild3" : {
+					"name" : "Mage Guild, Level 3",
+					"description" : "Teaches spells of the third circle to visiting heroes who own a spell book.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 6,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6
 					}
 				},
-				"mageGuild4": {
-					"name": "Mage Guild, Level 4",
-					"description": "Teaches spells of the fourth circle to visiting heroes who own a spell book.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 8,
-						"sulfur": 8,
-						"crystal": 8,
-						"gems": 8
+				"mageGuild4" : {
+					"name" : "Mage Guild, Level 4",
+					"description" : "Teaches spells of the fourth circle to visiting heroes who own a spell book.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 8,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8
 					}
 				},
-				"mageGuild5": {
-					"name": "Mage Guild, Level 5",
-					"description": "Teaches spells of the fifth circle to visiting heroes who own a spell book.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5,
-						"mercury": 10,
-						"sulfur": 10,
-						"crystal": 10,
-						"gems": 10
+				"mageGuild5" : {
+					"name" : "Mage Guild, Level 5",
+					"description" : "Teaches spells of the fifth circle to visiting heroes who own a spell book.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 10,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10
 					}
 				},
-				"shipyard": {
-					"name": "Shipyard",
-					"description": "Builds boats for heroes of Atlantis.",
-					"cost": {
-						"gold": 2000,
-						"wood": 20
+				"shipyard" : {
+					"name" : "Shipyard",
+					"description" : "Builds boats for heroes of Atlantis.",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 20
 					}
 				},
-				"ship": {
-					"name": "Ship",
-					"description": "A boat is moored at the shipyard."
+				"ship" : {
+					"name" : "Ship",
+					"description" : "A boat is moored at the shipyard."
 				},
-				"grail": {
-					"name": "Heart of Atlantis",
-					"description": "The living heart of the drowned empire. Provides 5000 gold per day, increases creature growth by 50% and lets all your heroes cast Water spells at Expert level.",
-					"bonuses": [
+				"grail" : {
+					"name" : "Heart of Atlantis",
+					"description" : "The living heart of the drowned empire. Provides 5000 gold per day, increases creature growth by 50% and lets all your heroes cast Water spells at Expert level.",
+					"bonuses" : [
 						{
-							"type": "MAGIC_SCHOOL_SKILL",
-							"subtype": "spellSchool.water",
-							"val": 3,
-							"propagator": "PLAYER"
+							"type" : "MAGIC_SCHOOL_SKILL",
+							"subtype" : "spellSchool.water",
+							"val" : 3,
+							"propagator" : "PLAYER"
 						}
 					]
 				},
-				"special1": {
-					"name": "Archive of Atlantis",
-					"description": "Scrolls saved from the flood. Each visiting hero permanently gains +1 Knowledge (once per hero).",
-					"cost": {
-						"gold": 1500,
-						"wood": 5
+				"special1" : {
+					"name" : "Archive of Atlantis",
+					"description" : "Scrolls saved from the flood. Each visiting hero permanently gains +1 Knowledge (once per hero).",
+					"cost" : {
+						"gold" : 1500,
+						"wood" : 5
 					},
-					"requires": [
+					"requires" : [
 						"mageGuild1"
 					],
-					"configuration": {
-						"visitMode": "hero",
-						"rewards": [
+					"configuration" : {
+						"visitMode" : "hero",
+						"rewards" : [
 							{
-								"message": "You study the scrolls saved from the flood. Your Knowledge increases by 1.",
-								"primary": {
-									"knowledge": 1
+								"message" : "You study the scrolls saved from the flood. Your Knowledge increases by 1.",
+								"primary" : {
+									"knowledge" : 1
 								}
 							}
 						]
 					}
 				},
-				"special2": {
-					"name": "Tidal Barrier",
-					"description": "A wall of living water shields the town. The hero defending the town during a siege gains +2 Spell Power.",
-					"cost": {
-						"gold": 1500,
-						"ore": 5,
-						"crystal": 2
+				"special2" : {
+					"name" : "Tidal Barrier",
+					"description" : "A wall of living water shields the town. The hero defending the town during a siege gains +2 Spell Power.",
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 5,
+						"crystal" : 2
 					},
-					"requires": [
+					"requires" : [
 						"fort"
 					],
-					"bonuses": [
+					"bonuses" : [
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype": "primarySkill.spellpower",
-							"val": 2
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.spellpower",
+							"val" : 2
 						}
 					]
 				},
-				"special3": {
-					"name": "Lighthouse of the Deep",
-					"description": "Its light guides ships through the darkest waters. All your heroes gain +500 movement points at sea.",
-					"cost": {
-						"gold": 2000,
-						"ore": 5
+				"special3" : {
+					"name" : "Lighthouse of the Deep",
+					"description" : "Its light guides ships through the darkest waters. All your heroes gain +500 movement points at sea.",
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5
 					},
-					"requires": [
+					"requires" : [
 						"shipyard"
 					],
-					"bonuses": [
+					"bonuses" : [
 						{
-							"propagator": "PLAYER",
-							"type": "MOVEMENT",
-							"subtype": "heroMovementSea",
-							"val": 500
+							"propagator" : "PLAYER",
+							"type" : "MOVEMENT",
+							"subtype" : "heroMovementSea",
+							"val" : 500
 						}
 					]
 				},
-				"dwellingLvl1": {
-					"name": "Triton Barracks",
-					"description": "Allows recruitment of Tritons.",
-					"cost": {
-						"gold": 500,
-						"ore": 5,
-						"wood": 5
+				"dwellingLvl1" : {
+					"name" : "Triton Barracks",
+					"description" : "Allows recruitment of Tritons.",
+					"cost" : {
+						"gold" : 500,
+						"ore" : 5,
+						"wood" : 5
 					},
-					"requires": [
+					"requires" : [
 						"fort"
 					]
 				},
-				"dwellingUpLvl1": {
-					"name": "Legion Barracks",
-					"description": "Allows recruitment of Triton Legionaries.",
-					"cost": {
-						"gold": 1000,
-						"ore": 5
+				"dwellingUpLvl1" : {
+					"name" : "Legion Barracks",
+					"description" : "Allows recruitment of Triton Legionaries.",
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5
 					},
-					"upgrades": "dwellingLvl1"
+					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingLvl2": {
-					"name": "Harpooner Wharf",
-					"description": "Allows recruitment of Harpooners.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"ore": 5
+				"dwellingLvl2" : {
+					"name" : "Harpooner Wharf",
+					"description" : "Allows recruitment of Harpooners.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5
 					},
-					"requires": [
+					"requires" : [
 						"dwellingLvl1"
 					]
 				},
-				"dwellingUpLvl2": {
-					"name": "Hunters' Lodge",
-					"description": "Allows recruitment of Leviathan Hunters.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"dwellingUpLvl2" : {
+					"name" : "Hunters' Lodge",
+					"description" : "Allows recruitment of Leviathan Hunters.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					},
-					"upgrades": "dwellingLvl2",
-					"requires": [
+					"upgrades" : "dwellingLvl2",
+					"requires" : [
 						"blacksmith"
 					]
 				},
-				"dwellingLvl3": {
-					"name": "Hippocampus Lagoon",
-					"description": "Allows recruitment of Hippocampi.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"dwellingLvl3" : {
+					"name" : "Hippocampus Lagoon",
+					"description" : "Allows recruitment of Hippocampi.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					},
-					"requires": [
+					"requires" : [
 						"dwellingLvl1"
 					]
 				},
-				"dwellingUpLvl3": {
-					"name": "War Lagoon",
-					"description": "Allows recruitment of War Hippocampi.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5,
-						"crystal": 2
+				"dwellingUpLvl3" : {
+					"name" : "War Lagoon",
+					"description" : "Allows recruitment of War Hippocampi.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"crystal" : 2
 					},
-					"upgrades": "dwellingLvl3"
+					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingLvl4": {
-					"name": "Orichalcum Forge",
-					"description": "Allows recruitment of Orichalcum Guards.",
-					"cost": {
-						"gold": 2000,
-						"ore": 5,
-						"wood": 5
+				"dwellingLvl4" : {
+					"name" : "Orichalcum Forge",
+					"description" : "Allows recruitment of Orichalcum Guards.",
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"wood" : 5
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingLvl3"
@@ -1275,27 +1275,27 @@
 						]
 					]
 				},
-				"dwellingUpLvl4": {
-					"name": "Praetorium",
-					"description": "Allows recruitment of Orichalcum Praetorians.",
-					"cost": {
-						"gold": 2000,
-						"ore": 5,
-						"crystal": 3
+				"dwellingUpLvl4" : {
+					"name" : "Praetorium",
+					"description" : "Allows recruitment of Orichalcum Praetorians.",
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"crystal" : 3
 					},
-					"upgrades": "dwellingLvl4"
+					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingLvl5": {
-					"name": "Temple of the Oracle",
-					"description": "Allows recruitment of Oracles.",
-					"cost": {
-						"gold": 3000,
-						"wood": 5,
-						"ore": 5,
-						"crystal": 2,
-						"gems": 2
+				"dwellingLvl5" : {
+					"name" : "Temple of the Oracle",
+					"description" : "Allows recruitment of Oracles.",
+					"cost" : {
+						"gold" : 3000,
+						"wood" : 5,
+						"ore" : 5,
+						"crystal" : 2,
+						"gems" : 2
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"mageGuild1"
@@ -1305,52 +1305,52 @@
 						]
 					]
 				},
-				"dwellingUpLvl5": {
-					"name": "Sanctum of Visions",
-					"description": "Allows recruitment of Great Oracles.",
-					"cost": {
-						"gold": 1000,
-						"crystal": 2,
-						"gems": 2
+				"dwellingUpLvl5" : {
+					"name" : "Sanctum of Visions",
+					"description" : "Allows recruitment of Great Oracles.",
+					"cost" : {
+						"gold" : 1000,
+						"crystal" : 2,
+						"gems" : 2
 					},
-					"upgrades": "dwellingLvl5",
-					"requires": [
+					"upgrades" : "dwellingLvl5",
+					"requires" : [
 						"mageGuild2"
 					]
 				},
-				"dwellingLvl6": {
-					"name": "Kraken Grotto",
-					"description": "Allows recruitment of Krakens.",
-					"cost": {
-						"gold": 5000,
-						"ore": 10,
-						"wood": 10,
-						"crystal": 5
+				"dwellingLvl6" : {
+					"name" : "Kraken Grotto",
+					"description" : "Allows recruitment of Krakens.",
+					"cost" : {
+						"gold" : 5000,
+						"ore" : 10,
+						"wood" : 10,
+						"crystal" : 5
 					},
-					"requires": [
+					"requires" : [
 						"dwellingLvl4"
 					]
 				},
-				"dwellingUpLvl6": {
-					"name": "Abyssal Grotto",
-					"description": "Allows recruitment of Deep Krakens.",
-					"cost": {
-						"gold": 3000,
-						"ore": 5,
-						"crystal": 5
+				"dwellingUpLvl6" : {
+					"name" : "Abyssal Grotto",
+					"description" : "Allows recruitment of Deep Krakens.",
+					"cost" : {
+						"gold" : 3000,
+						"ore" : 5,
+						"crystal" : 5
 					},
-					"upgrades": "dwellingLvl6"
+					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingLvl7": {
-					"name": "Leviathan Trench",
-					"description": "Allows recruitment of Leviathans.",
-					"cost": {
-						"gold": 10000,
-						"ore": 10,
-						"wood": 10,
-						"crystal": 15
+				"dwellingLvl7" : {
+					"name" : "Leviathan Trench",
+					"description" : "Allows recruitment of Leviathans.",
+					"cost" : {
+						"gold" : 10000,
+						"ore" : 10,
+						"wood" : 10,
+						"crystal" : 15
 					},
-					"requires": [
+					"requires" : [
 						"allOf",
 						[
 							"dwellingLvl5"
@@ -1360,154 +1360,154 @@
 						]
 					]
 				},
-				"dwellingUpLvl7": {
-					"name": "Throne of the Deep",
-					"description": "Allows recruitment of Ancient Leviathans.",
-					"cost": {
-						"gold": 20000,
-						"ore": 10,
-						"wood": 10,
-						"crystal": 20
+				"dwellingUpLvl7" : {
+					"name" : "Throne of the Deep",
+					"description" : "Allows recruitment of Ancient Leviathans.",
+					"cost" : {
+						"gold" : 20000,
+						"ore" : 10,
+						"wood" : 10,
+						"crystal" : 20
 					},
-					"upgrades": "dwellingLvl7",
-					"requires": [
+					"upgrades" : "dwellingLvl7",
+					"requires" : [
 						"mageGuild3"
 					]
 				},
-				"horde1": {
-					"name": "Coral Gardens",
-					"description": "Living coral feeds the barracks. Increases the weekly growth of Tritons by 6.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"horde1" : {
+					"name" : "Coral Gardens",
+					"description" : "Living coral feeds the barracks. Increases the weekly growth of Tritons by 6.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					},
-					"upgrades": "dwellingLvl1"
+					"upgrades" : "dwellingLvl1"
 				},
-				"horde1Upgr": {
-					"name": "Coral Gardens",
-					"description": "Living coral feeds the barracks. Increases the weekly growth of Triton Legionaries by 6.",
-					"upgrades": "dwellingUpLvl1",
-					"requires": [
+				"horde1Upgr" : {
+					"name" : "Coral Gardens",
+					"description" : "Living coral feeds the barracks. Increases the weekly growth of Triton Legionaries by 6.",
+					"upgrades" : "dwellingUpLvl1",
+					"requires" : [
 						"horde1"
 					]
 				},
-				"horde2": {
-					"name": "Hippocampus Stables",
-					"description": "Sheltered pens for young hippocampi. Increases the weekly growth of Hippocampi by 3.",
-					"cost": {
-						"gold": 1000,
-						"wood": 5
+				"horde2" : {
+					"name" : "Hippocampus Stables",
+					"description" : "Sheltered pens for young hippocampi. Increases the weekly growth of Hippocampi by 3.",
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
 					},
-					"upgrades": "dwellingLvl3"
+					"upgrades" : "dwellingLvl3"
 				},
-				"horde2Upgr": {
-					"name": "Hippocampus Stables",
-					"description": "Sheltered pens for young hippocampi. Increases the weekly growth of War Hippocampi by 3.",
-					"upgrades": "dwellingUpLvl3",
-					"requires": [
+				"horde2Upgr" : {
+					"name" : "Hippocampus Stables",
+					"description" : "Sheltered pens for young hippocampi. Increases the weekly growth of War Hippocampi by 3.",
+					"upgrades" : "dwellingUpLvl3",
+					"requires" : [
 						"horde2"
 					]
 				}
 			},
-			"siege": {
-				"shooter": "harpooner",
-				"towerIconSmall": "atlantis/siege/tower-small.png",
-				"towerIconLarge": "atlantis/siege/tower-large.png",
-				"imagePrefix": "atlantis/siege/SGAT",
-				"gate": {
-					"arch": {
-						"x": 484,
-						"y": 204
+			"siege" : {
+				"shooter" : "harpooner",
+				"towerIconSmall" : "atlantis/siege/tower-small.png",
+				"towerIconLarge" : "atlantis/siege/tower-large.png",
+				"imagePrefix" : "atlantis/siege/SGAT",
+				"gate" : {
+					"arch" : {
+						"x" : 484,
+						"y" : 204
 					},
-					"gate": {
-						"x": 396,
-						"y": 246
+					"gate" : {
+						"x" : 396,
+						"y" : 246
 					}
 				},
-				"moat": {
-					"bank": {
-						"x": 386,
-						"y": 62
+				"moat" : {
+					"bank" : {
+						"x" : 386,
+						"y" : 62
 					},
-					"moat": {
-						"x": 386,
-						"y": 62
+					"moat" : {
+						"x" : 386,
+						"y" : 62
 					}
 				},
-				"static": {
-					"background": {
-						"x": 586,
-						"y": 40
+				"static" : {
+					"background" : {
+						"x" : 586,
+						"y" : 40
 					},
-					"bottom": {
-						"x": 516,
-						"y": 340
+					"bottom" : {
+						"x" : 516,
+						"y" : 340
 					},
-					"top": {
-						"x": 516,
-						"y": 78
+					"top" : {
+						"x" : 516,
+						"y" : 78
 					}
 				},
-				"towers": {
-					"bottom": {
-						"battlement": {
-							"x": 620,
-							"y": 506
+				"towers" : {
+					"bottom" : {
+						"battlement" : {
+							"x" : 620,
+							"y" : 506
 						},
-						"creature": {
-							"x": 404,
-							"y": 321
+						"creature" : {
+							"x" : 404,
+							"y" : 321
 						},
-						"tower": {
-							"x": 620,
-							"y": 506
+						"tower" : {
+							"x" : 620,
+							"y" : 506
 						}
 					},
-					"keep": {
-						"battlement": {
-							"x": 722,
-							"y": 90
+					"keep" : {
+						"battlement" : {
+							"x" : 722,
+							"y" : 90
 						},
-						"creature": {
-							"x": 519,
-							"y": 22
+						"creature" : {
+							"x" : 519,
+							"y" : 22
 						},
-						"tower": {
-							"x": 722,
-							"y": 90
+						"tower" : {
+							"x" : 722,
+							"y" : 90
 						}
 					},
-					"top": {
-						"battlement": {
-							"x": 568,
-							"y": 18
+					"top" : {
+						"battlement" : {
+							"x" : 568,
+							"y" : 18
 						},
-						"creature": {
-							"x": 351,
-							"y": -166
+						"creature" : {
+							"x" : 351,
+							"y" : -166
 						},
-						"tower": {
-							"x": 568,
-							"y": 18
+						"tower" : {
+							"x" : 568,
+							"y" : 18
 						}
 					}
 				},
-				"walls": {
-					"bottom": {
-						"x": 534,
-						"y": 404
+				"walls" : {
+					"bottom" : {
+						"x" : 534,
+						"y" : 404
 					},
-					"bottomMid": {
-						"x": 486,
-						"y": 302
+					"bottomMid" : {
+						"x" : 486,
+						"y" : 302
 					},
-					"upper": {
-						"x": 536,
-						"y": 60
+					"upper" : {
+						"x" : 536,
+						"y" : 60
 					},
-					"upperMid": {
-						"x": 490,
-						"y": 146
+					"upperMid" : {
+						"x" : 490,
+						"y" : 146
 					}
 				}
 			}

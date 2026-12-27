@@ -1,20 +1,20 @@
 {
-	"name": "Atlantis",
-	"description": "Atlantis, a new neutral town: an empire of mage-engineers that sank beneath the sea returns to the shores. 14 creatures, 2 hero classes, 16 heroes, its own town screen, siege, puzzle map, unit animations, sounds and music. HotA is not required.",
-	"author": "Smismas",
-	"contact": "https://github.com/Smismas/atlantis-town",
-	"licenseName": "CC BY-NC-SA 4.0",
-	"licenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-	"version": "1.0.1",
-	"modType": "Town",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Atlantis",
+	"description" : "Atlantis, a new neutral town: an empire of mage-engineers that sank beneath the sea returns to the shores. 14 creatures, 2 hero classes, 16 heroes, its own town screen, siege, puzzle map, unit animations, sounds and music. HotA is not required.",
+	"author" : "Smismas",
+	"contact" : "https://github.com/Smismas/atlantis-town",
+	"licenseName" : "CC BY-NC-SA 4.0",
+	"licenseURL" : "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+	"version" : "1.0.1",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"changelog": {
-		"1.0.1": [
+	"changelog" : {
+		"1.0.1" : [
 			"The mod ID is now atlantyda-town, because atlantis-town belongs to another mod. Remove the old atlantis-town folder; saved games made with 1.0.0 do not work with this version."
 		],
-		"1.0.0": [
+		"1.0.0" : [
 			"First public release, for VCMI 1.8.0 and newer.",
 			"The Atlantis town: 7 creature levels with upgrades, 2 hero classes, 16 heroes, 5 mage guild levels, special buildings and a grail.",
 			"Own graphics for the town screen, siege, puzzle map, adventure map town, creatures and hero portraits.",
@@ -23,23 +23,23 @@
 			"English and Polish texts."
 		]
 	},
-	"polish": {
-		"name": "Atlantyda",
-		"description": "Atlantyda, nowe neutralne miasto: zatopione imperium magów-inżynierów wraca na wybrzeża. 14 jednostek, 2 klasy, 16 bohaterów, własny ekran miasta, oblężenie, układanka Obelisku, animacje i dźwięki jednostek oraz muzyka. HotA nie jest wymagana.",
-		"translations": [
+	"polish" : {
+		"name" : "Atlantyda",
+		"description" : "Atlantyda, nowe neutralne miasto: zatopione imperium magów-inżynierów wraca na wybrzeża. 14 jednostek, 2 klasy, 16 bohaterów, własny ekran miasta, oblężenie, układanka Obelisku, animacje i dźwięki jednostek oraz muzyka. HotA nie jest wymagana.",
+		"translations" : [
 			"translation/polish.json"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/faction.json"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/creatures.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/heroClasses.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes.json"
 	]
 }
